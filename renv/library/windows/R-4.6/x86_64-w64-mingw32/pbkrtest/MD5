@@ -1,5 +1,5 @@
 8e872a819690541db1267761c687a7ff *CITATION
-5d65b4fcfedf838c4c581b1b3bd053d5 *DESCRIPTION
+941624f255620768f9547fe76b8f9972 *DESCRIPTION
 a4d7e07e27a8935ee3d1f03f779f50ca *INDEX
 c22b9b0a94c6ad22a6f3abd31e41b99a *Meta/Rd.rds
 da794ece50a4c1d456522b41ebb8eb58 *Meta/data.rds
@@ -7,7 +7,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 0100cb45c3b311836ad4dce84afe9360 *Meta/hsearch.rds
 a92a96a4122251ec24f74fa3573bf987 *Meta/links.rds
 028fa9369a70ab9e09d8b8abd8bd134a *Meta/nsInfo.rds
-69360e5a024f889222f4f40e6e8ad7a2 *Meta/package.rds
+d58ccb4add8846b08eadff27abdf4ed4 *Meta/package.rds
 529aa68374724deb76076dc724b5a3fd *Meta/vignette.rds
 07f13014f772c6521903b2d2234bb4da *NAMESPACE
 0d42ae38636e6446bbef736511875152 *NEWS
@@ -28,8 +28,8 @@ d79933898f87f3910516e20c2c7a4e3d *doc/a02-coercion.R
 70014b6b49f6cc0900aab7ca2609a59c *doc/index.html
 3c21408a8a3c564c78b2ba293440943d *help/AnIndex
 d183f2793771ce15167a01db557c4ba2 *help/aliases.rds
-5369d98536b93a602d9d0f94f4d75135 *help/paths.rds
-bd0a7d2c51b85ed24fdc4687195e9d9e *help/pbkrtest.rdb
-763efc2b2fce184b404e106163396895 *help/pbkrtest.rdx
+380a8557637fbd9ea814cfd4e844ed04 *help/paths.rds
+655740b0af73b2d9f629f56a3aa4091d *help/pbkrtest.rdb
+bd797eb21d8fa950dc918d75535d64a7 *help/pbkrtest.rdx
 6734c612ab491998737a534228126ff1 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

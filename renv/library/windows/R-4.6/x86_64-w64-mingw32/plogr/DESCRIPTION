@@ -17,7 +17,7 @@ Author: Kirill Müller [aut, cre], Sergey Podobry [cph] (Author of the bundled p
 Maintainer: Kirill Müller <krlmlr+r@mailbox.org>
 Repository: RSPM
 Date/Publication: 2018-03-25 15:25:27 UTC
-Built: R 4.6.1; ; 2026-11-19 12:17:08 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:22:03 UTC; windows
 RemoteType: standard
 RemoteRef: plogr
 RemotePkgRef: plogr

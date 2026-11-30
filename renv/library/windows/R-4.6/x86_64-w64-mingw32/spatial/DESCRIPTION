@@ -17,7 +17,7 @@ Author: Brian Ripley [aut, cre, cph], Roger Bivand [ctb], William Venables [cph]
 Maintainer: Brian Ripley <ripley@stats.ox.ac.uk>
 Repository: CRAN
 Date/Publication: 2023-07-20 15:08:46 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:18:42 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:23:17 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: spatial

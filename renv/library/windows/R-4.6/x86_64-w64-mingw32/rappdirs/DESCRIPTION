@@ -23,7 +23,7 @@ Author: Hadley Wickham [trl, cre, cph], Sridhar Ratnakumar [aut], Trent Mick [au
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
 Date/Publication: 2026-01-17 08:40:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:37 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:40:48 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: rappdirs

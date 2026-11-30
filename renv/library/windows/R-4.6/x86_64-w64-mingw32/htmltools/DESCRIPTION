@@ -25,7 +25,7 @@ Author: Joe Cheng [aut], Carson Sievert [aut, cre] (ORCID: <https://orcid.org/00
 Maintainer: Carson Sievert <carson@posit.co>
 Repository: CRAN
 Date/Publication: 2025-12-04 11:50:09 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:14:40 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 03:49:10 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: htmltools

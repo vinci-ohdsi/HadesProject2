@@ -1,11 +1,11 @@
-fa64be4b18477c9a0d194f586e885cf1 *DESCRIPTION
+7caac3fa31b1272326c0ef7d65662fe5 *DESCRIPTION
 b30dead89125b8d327516aad91ee337e *INDEX
 e6d07ed4463d5edfee7082a48409d9a5 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 240ef8d5fb27ce6dfac7b301ca1e294f *Meta/hsearch.rds
 91ba3d4c343e9790370bb7d7dc7204d4 *Meta/links.rds
 46cb54b48dce3658114e4c4416ccffff *Meta/nsInfo.rds
-7b6830d52c1243247222f358a392bc0e *Meta/package.rds
+03de9db2b1d5c6f012f5effaf6785761 *Meta/package.rds
 082dce73bce43af8ebcfeba78ef2f4ab *Meta/vignette.rds
 e40952431a94ea3909c47dc4f4cfcb70 *NAMESPACE
 2edac1aa487166dd1263bfebe72d56cf *NEWS.md
@@ -36,10 +36,10 @@ a6d7be2a75eb7d86f8e46b53a53113b3 *doc/UsingQueryNamespaces.R
 1aec98b06cbde287608fa80a44533d2d *doc/UsingQueryNamespaces.pdf
 8e81b9302ed1a6e4a3d3f3fb57bb48a6 *doc/index.html
 c4ac65877e64b6e2ebdf637b8395db6a *help/AnIndex
-658284ec19ae239332043bf922efa2f3 *help/ResultModelManager.rdb
-32d4e112bec67d9c5cf20d676be0c1d2 *help/ResultModelManager.rdx
+dd288526914a49966bbe39bf2847616e *help/ResultModelManager.rdb
+13c52ce4d5bfa7338e8e9868497cbd9e *help/ResultModelManager.rdx
 a13ddda42af1e1a0945de416e27681dc *help/aliases.rds
-c82900fee278baac62bb78a8ca4afdf4 *help/paths.rds
+4ef19f6409ed20707ce733ffb33612df *help/paths.rds
 e44bb82bf3c5f89b124e78d7dfdc9487 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 fdb97b2b8687a95654ed914de063b95e *pg_upload.py

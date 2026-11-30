@@ -28,7 +28,7 @@ Author: Hadley Wickham [aut, cre], Posit Software, PBC [cph, fnd], R Core team [
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
 Date/Publication: 2026-01-11 09:10:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:37:00 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 14:07:30 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: testthat

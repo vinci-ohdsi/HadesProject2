@@ -20,7 +20,7 @@ Packaged: 2025-02-05 12:57:47 UTC; gaborcsardi
 Author: Gábor Csárdi [cre], Hadley Wickham [aut], Winston Chang [aut], Robert Flight [aut], Kirill Müller [aut], Jim Hester [aut], R Core team [ctb], Posit Software, PBC [cph, fnd]
 Repository: CRAN
 Date/Publication: 2025-02-05 13:40:02 UTC
-Built: R 4.6.1; ; 2026-11-19 12:18:39 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:23:15 UTC; windows
 RemoteType: standard
 RemoteRef: sessioninfo
 RemotePkgRef: sessioninfo

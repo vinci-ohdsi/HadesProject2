@@ -24,7 +24,7 @@ Author: Hao Zhu [aut, cre] (<https://orcid.org/0000-0002-3386-6076>), Thomas Tra
 Maintainer: Hao Zhu <haozhu233@gmail.com>
 Repository: CRAN
 Date/Publication: 2024-01-24 14:20:02 UTC
-Built: R 4.6.1; ; 2026-11-19 12:54:45 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:54:16 UTC; windows
 RemoteType: standard
 RemoteRef: kableExtra
 RemotePkgRef: kableExtra

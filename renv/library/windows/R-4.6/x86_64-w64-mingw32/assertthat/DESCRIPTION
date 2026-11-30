@@ -16,7 +16,7 @@ Author: Hadley Wickham [aut, cre]
 Maintainer: Hadley Wickham <hadley@rstudio.com>
 Repository: CRAN
 Date/Publication: 2019-03-21 14:53:46 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:24 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:40:35 UTC; windows
 RemoteType: standard
 RemoteRef: assertthat
 RemotePkgRef: assertthat

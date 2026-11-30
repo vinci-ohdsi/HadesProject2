@@ -23,7 +23,7 @@ Author: Lionel Henry [aut, cre], Hadley Wickham [aut], Posit Software, PBC [cph,
 Maintainer: Lionel Henry <lionel@posit.co>
 Repository: CRAN
 Date/Publication: 2024-03-11 14:10:02 UTC
-Built: R 4.6.2; ; 2026-11-16 05:06:05 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:22:15 UTC; windows
 RemoteType: standard
 RemoteRef: tidyselect
 RemotePkgRef: tidyselect

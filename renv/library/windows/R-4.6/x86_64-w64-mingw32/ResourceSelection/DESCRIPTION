@@ -18,7 +18,7 @@ Packaged: 2023-06-27 20:35:28 UTC; Peter
 Author: Subhash R. Lele [aut], Jonah L. Keim [aut], Peter Solymos [aut, cre] (<https://orcid.org/0000-0001-7337-1740>)
 Repository: CRAN
 Date/Publication: 2023-07-08 22:10:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:40:49 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:11:56 UTC; windows
 RemoteType: standard
 RemoteRef: ResourceSelection
 RemotePkgRef: ResourceSelection

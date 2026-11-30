@@ -19,7 +19,7 @@ Packaged: 2023-10-02 01:58:41 UTC; kentr
 Author: Mike Bostock [aut, cph] (d3.js library in htmlwidgets/lib, http://d3js.org), Kent Russell [aut, cre, cph] (R interface), Gregor Aisch [aut, cph] (d3-jetpack creator, https://github.com/gka/d3-jetpack), Adam Pearce [aut] (core contributor to d3-jetpack), Ben Ortiz [ctb]
 Repository: CRAN
 Date/Publication: 2023-10-02 14:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 06:52:16 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 14:34:35 UTC; windows
 RemoteType: standard
 RemoteRef: d3r
 RemotePkgRef: d3r

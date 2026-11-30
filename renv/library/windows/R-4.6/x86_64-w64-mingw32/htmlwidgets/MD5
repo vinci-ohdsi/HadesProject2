@@ -1,4 +1,4 @@
-fcebdd3d8c05955aeecdffc2ead8aa11 *DESCRIPTION
+9e7a10b28d92c6c31efe376f559b1d30 *DESCRIPTION
 4a0c48de699685f55d21894d308f9da3 *INDEX
 c65aaefd974c8b612cee9903fd37095a *LICENSE
 48ea9c11dd7749ad14e4f91a6c1cc639 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 944633304906b8cc01afa159ef92722b *Meta/hsearch.rds
 5ef6af564a4deddb955127bc0ec0a1d2 *Meta/links.rds
 38ad4f3cd6e5518293f517d2e6c9ea00 *Meta/nsInfo.rds
-75730491dfe99eadeddbe1fd06165577 *Meta/package.rds
+25b6438ee0d420f272fc314fe59c772d *Meta/package.rds
 d772dd2e44dc89022ac1ac83f25304f3 *Meta/vignette.rds
 652a89fb7c5c79f3fc1b6fbb860a27dd *NAMESPACE
 9bae0410ec9b7b7750af6b3f3b352150 *NEWS.md
@@ -24,9 +24,9 @@ b8d916b0b97f5291bb515636b4057ddd *doc/develop_sizing.Rmd
 b81367e6ad6582637d8f10c9db48c22a *doc/index.html
 ad154e15a27bc8e2488e93edef401a1d *help/AnIndex
 e2c5adae88af08d8ceb3c7c843efbe3c *help/aliases.rds
-a47c8e539c57c7d56366f910e504c097 *help/htmlwidgets.rdb
-e8e60289445636ed686874f267a16dda *help/htmlwidgets.rdx
-de9f5134de40262dd83f2ec71d02e6d8 *help/paths.rds
+184b062b4807bb9a4a3f2d9765cad4e4 *help/htmlwidgets.rdb
+0fb0c0859d247aab597a2c840885a9db *help/htmlwidgets.rdx
+713fd28bdfa17b7bc70cda1f6a998745 *help/paths.rds
 80cafa65e311f84a42a19cfbedc3c6bf *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 6349641ac577c3e0f6459d53600dafff *templates/widget_js.txt

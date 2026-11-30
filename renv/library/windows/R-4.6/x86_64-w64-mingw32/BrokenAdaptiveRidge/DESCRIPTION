@@ -17,7 +17,7 @@ Packaged: 2025-07-23 16:32:53 UTC; msuchard
 Author: Marc A. Suchard [aut, cre], Eric Kawaguchi [aut], Ning Li [aut], Gang Li [aut], Observational Health Data Sciences and Informatics [cph]
 Repository: CRAN
 Date/Publication: 2025-07-23 17:10:02 UTC
-Built: R 4.6.1; ; 2026-11-19 12:49:44 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:50:15 UTC; windows
 RemoteType: standard
 RemoteRef: BrokenAdaptiveRidge
 RemotePkgRef: BrokenAdaptiveRidge

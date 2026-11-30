@@ -1,11 +1,11 @@
-cc03225bd3364427056984a713a5d883 *DESCRIPTION
+c8254dbf41243465ad5a61faee7c0876 *DESCRIPTION
 695d733e54be404d5f4944f17ef9b803 *INDEX
 f296ce09a1558867cd77ce184b2f7276 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 e330dee789fb0a8478154c9677efabbd *Meta/hsearch.rds
 be48467a1751ecb49e67d031d6302746 *Meta/links.rds
 23864e557995799253fe1f2d66e546d1 *Meta/nsInfo.rds
-b1f0d42662ef9b7ab6cd433b41ec8bc0 *Meta/package.rds
+efa3eae76a07aad5704bfa40844ca676 *Meta/package.rds
 b3cd55b2ddfa8e6bf328211ca5b9241b *NAMESPACE
 cb7f9a1c05ea8f228d6df93a9453ba19 *NEWS
 d6c68f1fe41ced6e98a766a3757313da *R/whisker
@@ -13,9 +13,9 @@ ce440f50c29d896401faef246b5f290a *R/whisker.rdb
 70db741de6242b66a73bc2c914dcc916 *R/whisker.rdx
 799b2f26310411a63e26c8aaa6cbaf75 *help/AnIndex
 9680fe91094873e5c3c01f1f2711babf *help/aliases.rds
-6245f720eb782b83bb526a9dddfe9112 *help/paths.rds
-8912b9035fdce4ee6279a92a593cfbc4 *help/whisker.rdb
-f98765acf1ae7a044bbed7831bd64751 *help/whisker.rdx
+603976f13625daf1bbe7a2179a26e22f *help/paths.rds
+8d2c281906f5aefd4d6c9099fbf534bb *help/whisker.rdb
+7bc69d3d007f51d5377f150b375a6153 *help/whisker.rdx
 d227ff0f4a5e6d51cd846e5adf13a0d0 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 9a86fcc5035602b66aa0bd7396911b13 *specs/comments.json

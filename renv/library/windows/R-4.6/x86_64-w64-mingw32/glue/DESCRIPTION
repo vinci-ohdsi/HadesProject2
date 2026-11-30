@@ -24,7 +24,7 @@ Author: Jim Hester [aut] (ORCID: <https://orcid.org/0000-0002-2739-7082>), Jenni
 Maintainer: Jennifer Bryan <jenny@posit.co>
 Repository: CRAN
 Date/Publication: 2026-04-17 05:11:01 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:30 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 02:44:13 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: glue

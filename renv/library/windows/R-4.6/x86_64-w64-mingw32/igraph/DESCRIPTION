@@ -44,7 +44,7 @@ Author: Gábor Csárdi [aut] (ORCID: <https://orcid.org/0000-0001-7098-9676>), T
 Maintainer: Kirill Müller <kirill@cynkra.com>
 Repository: CRAN
 Date/Publication: 2026-09-30 15:40:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:06:27 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:22:45 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: igraph

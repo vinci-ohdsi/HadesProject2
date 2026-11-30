@@ -26,7 +26,7 @@ Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
 Author: Egill Fridgeirsson [aut, cre], Jenna Reps [aut], Martijn Schuemie [aut], Marc Suchard [aut], Patrick Ryan [aut], Peter Rijnbeek [aut], Observational Health Data Science and Informatics [cph]
 Maintainer: Egill Fridgeirsson <e.fridgeirsson@erasmusmc.nl>
-Built: R 4.6.1; ; 2026-11-19 12:54:29 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:54:02 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteUsername: OHDSI

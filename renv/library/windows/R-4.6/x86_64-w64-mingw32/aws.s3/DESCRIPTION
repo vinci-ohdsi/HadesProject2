@@ -18,7 +18,7 @@ Packaged: 2025-08-18 23:50:23 UTC; rforge
 Author: Thomas J. Leeper [aut] (ORCID: <https://orcid.org/0000-0003-4097-6326>), Boettiger Carl [ctb], Andrew Martin [ctb], Mark Thompson [ctb], Tyler Hunt [ctb], Steven Akins [ctb], Bao Nguyen [ctb], Thierry Onkelinx [ctb], Andrii Degtiarov [ctb], Dhruv Aggarwal [ctb], Alyssa Columbus [ctb], Simon Urbanek [cre, ctb]
 Repository: CRAN
 Date/Publication: 2025-08-19 02:50:09 UTC
-Built: R 4.6.2; ; 2026-11-16 05:14:54 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:34:48 UTC; windows
 RemoteType: standard
 RemoteRef: aws.s3
 RemotePkgRef: aws.s3

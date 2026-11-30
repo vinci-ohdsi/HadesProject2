@@ -16,7 +16,7 @@ NeedsCompilation: no
 Packaged: 2026-02-20 02:51:53 UTC; dsco0
 Author: David B. Dahl [aut], David Scott [aut, cre], Charles Roosen [aut], Arni Magnusson [aut], Jonathan Swinton [aut], Ajay Shah [ctb], Arne Henningsen [ctb], Benno Puetz [ctb], Bernhard Pfaff [ctb], Claudio Agostinelli [ctb], Claudius Loehnert [ctb], David Mitchell [ctb], David Whiting [ctb], Fernando da Rosa [ctb], Guido Gay [ctb], Guido Schulz [ctb], Ian Fellows [ctb], Jeff Laake [ctb], John Walker [ctb], Jun Yan [ctb], Liviu Andronic [ctb], Markus Loecher [ctb], Martin Gubri [ctb], Matthieu Stigler [ctb], Robert Castelo [ctb], Seth Falcon [ctb], Stefan Edwards [ctb], Sven Garbade [ctb], Uwe Ligges [ctb]
 Date/Publication: 2026-02-22 11:20:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:14 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:41:09 UTC; windows
 RemoteType: standard
 RemoteRef: xtable
 RemotePkgRef: xtable

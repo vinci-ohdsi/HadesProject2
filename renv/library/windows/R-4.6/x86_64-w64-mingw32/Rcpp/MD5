@@ -1,12 +1,12 @@
 7599bada89d38a2474389682f552755e *CITATION
-dfdbff23ae45f5a6c86caeac4f69d83d *DESCRIPTION
+71d7979c0a65016f1d13e71177679b51 *DESCRIPTION
 7976530f6d9f65390dc27387160ebf73 *INDEX
 5fb1d47f3f46eb0ac027361916637346 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 16b393921e948ad744cec59fdbd28a51 *Meta/hsearch.rds
 7ee70135523ff0796045c94f6f15aa35 *Meta/links.rds
 2f21e6c6226a9031f859cd0f46aefa0c *Meta/nsInfo.rds
-5af81a716ccf6b3ee836c78315cf7d5e *Meta/package.rds
+f49adedfac52b622d31b6cc5753712cc *Meta/package.rds
 6adb7d23c61acad8c3de2b15e9d6ddd6 *Meta/vignette.rds
 f5ef3825b44e121e64fae1d52cd37960 *NAMESPACE
 fa0704e00767b158c0ee603c94ba0e21 *NEWS.Rd
@@ -100,10 +100,10 @@ f55a0d78225fef3970fc5f54fddb5801 *examples/functionCallback/newApiExample.r
 2b3ff26140686d910b4fe51505b817a3 *examples/performance/extractors.R
 33c7adefe3137cae65b189490c958c6a *examples/performance/performance.R
 7fae3c755e7a0ecf8ad9086c13950530 *help/AnIndex
-fb89e119b14864f78b264948f4addeee *help/Rcpp.rdb
-84f32322433cb3c15daa58e04c40a40f *help/Rcpp.rdx
+a20d367d11914bf59f872497b0652413 *help/Rcpp.rdb
+854f87b8bbfec482b6eba8ac79c6fb73 *help/Rcpp.rdx
 33f2d8c2a05f99b0d267ea53d57644bb *help/aliases.rds
-1e650422b4dc4d1aeb1b0e07559e6f0f *help/paths.rds
+535709fffe482f9e2ba4c0e1bfd9db53 *help/paths.rds
 4a89c56e8a70258d8a08231290bd8239 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 c43702432a8138a32aaee079bbf6e0cd *include/Rcpp.h
@@ -473,7 +473,7 @@ ea2eb551ebe2a0dbe31b89ff4d48b082 *include/Rcpp/vector/traits.h
 b53a80ae2aa1de12e8bd0fbff69c904b *include/Rcpp/vector/vector_from_string.h
 c156d485c87128d54fa2a916e214cd00 *include/RcppCommon.h
 83051c918c676565c50377280f3d80a9 *include/doxygen/Examples.h
-e5acf407d7cd2dec357d846c08f4aa21 *libs/x64/Rcpp.dll
+5c846a3577692ead6af50de54b56b006 *libs/x64/Rcpp.dll
 3aac5042d4aac7921a2516ce6e9994c4 *libs/x64/symbols.rds
 fc570e7927219c2ed9bdb13ca05134d9 *prompt/module.Rd
 e78047bdda3db5af33456370e65a98d0 *skeleton/Num.cpp

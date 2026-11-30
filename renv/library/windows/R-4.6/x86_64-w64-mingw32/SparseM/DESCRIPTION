@@ -15,7 +15,7 @@ Packaged: 2024-07-17 11:01:25 UTC; ripley
 Author: Roger Koenker [cre, aut], Pin Tian Ng [ctb] (Contributions to Sparse QR code), Yousef Saad [ctb] (author of sparskit2), Ben Shaby [ctb] (author of chol2csr), Martin Maechler [ctb] (chol() tweaks; S4, <https://orcid.org/0000-0002-8685-9910>)
 Repository: CRAN
 Date/Publication: 2024-07-17 16:10:06 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:46:30 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:40:34 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: SparseM

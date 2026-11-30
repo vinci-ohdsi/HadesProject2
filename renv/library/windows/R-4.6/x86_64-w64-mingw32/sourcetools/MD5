@@ -1,4 +1,4 @@
-b3e155b00fe32ff140613e2b5ea74e1b *DESCRIPTION
+84fef7e3a10cbd832b7c3e52e4dd51e0 *DESCRIPTION
 5d2ddf94d07d59d124ec622649359c9b *INDEX
 472904db5a93a07692b3fe24cabcf96c *LICENSE
 52d8f620eaf798c68163f5da2a4feb1e *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 41421362bd92996e7e4242ca9b8434d8 *Meta/hsearch.rds
 a6ff7db718241086d1418e0ff65f0e26 *Meta/links.rds
 a853cffc4dd79608ae8c3e1c2d5aa9d2 *Meta/nsInfo.rds
-aa692a8a88731e09edf555f7901e2f8b *Meta/package.rds
+baebdde99907f84c7d145c397eaceb01 *Meta/package.rds
 ce97ebaad581d3ce2c897cdcffa1d66c *NAMESPACE
 8b6a9916ce1d8ea10e56df1823bbb3e1 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/sourcetools
@@ -15,9 +15,9 @@ d6c68f1fe41ced6e98a766a3757313da *R/sourcetools
 046e803be03e9c16f34c0223f440f17a *README.md
 6a30548de5c776d638dc5a3a2efdf24d *help/AnIndex
 8125e5297c66875d3e44191276e93ebe *help/aliases.rds
-99b7b38b99d4ae3ae5b32d898b873638 *help/paths.rds
-703df50e07516e18861a7eccb00379c9 *help/sourcetools.rdb
-0f80111b0028d896156e36b5adff3955 *help/sourcetools.rdx
+365ad71223a6f9d0591a0a5130d36194 *help/paths.rds
+1267916eafb38615b5afdc5b3876821d *help/sourcetools.rdb
+52cd7bf93ff8cd6b8e4eb9ada2bbd246 *help/sourcetools.rdx
 af894497484fadd09d715bdb382a9e27 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 c5215eb66349006d73ad7e65ce54046b *include/sourcetools.h
@@ -51,5 +51,5 @@ dcc7425aca1b6c29ce2bbea16b61e045 *include/sourcetools/tokenization/Token.h
 6599c5daf2f3e59861153982cc00efef *include/sourcetools/tokenization/Tokenizer.h
 00c91c6e20bc534fa3a689c79770f46c *include/sourcetools/tokenization/tokenization.h
 1491ededa24449d40554757c96bebaf0 *include/sourcetools/utf8/utf8.h
-9dbafd70fdd502b86fefce606b2c9b5f *libs/x64/sourcetools.dll
+d125ce574423e62b453f453a358d8841 *libs/x64/sourcetools.dll
 bb92078c8f4bbbeaa510ae64581a6fbb *libs/x64/symbols.rds

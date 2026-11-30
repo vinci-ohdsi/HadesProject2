@@ -21,7 +21,7 @@ Author: Hadley Wickham [aut, cre], Posit Software, PBC [cph, fnd]
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
 Date/Publication: 2023-03-22 13:00:07 UTC
-Built: R 4.6.2; ; 2026-11-16 07:21:22 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 15:21:10 UTC; windows
 RemoteType: standard
 RemoteRef: modelr
 RemotePkgRef: modelr

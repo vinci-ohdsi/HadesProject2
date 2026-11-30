@@ -36,7 +36,7 @@ Packaged: 2026-02-03 09:30:08 UTC; vitalie
 Author: Vitalie Spinu [aut, cre], Garrett Grolemund [aut], Hadley Wickham [aut], Davis Vaughan [ctb], Ian Lyttle [ctb], Imanuel Costigan [ctb], Jason Law [ctb], Doug Mitarotonda [ctb], Joseph Larmarange [ctb], Jonathan Boiser [ctb], Chel Hee Lee [ctb]
 Repository: CRAN
 Date/Publication: 2026-02-04 09:00:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:14:42 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:01:50 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: lubridate

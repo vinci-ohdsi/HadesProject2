@@ -19,7 +19,7 @@ Author: Vitalie Spinu [aut, cre], Google Inc. [ctb, cph]
 Maintainer: Vitalie Spinu <spinuvit@gmail.com>
 Repository: CRAN
 Date/Publication: 2026-01-29 22:20:08 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:51 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 12:49:23 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: timechange

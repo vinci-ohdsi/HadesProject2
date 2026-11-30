@@ -45,7 +45,7 @@ Packaged: 2025-04-22 23:25:44 UTC; matth
 Author: Matthew Kay [aut, cre], Brenton M. Wiernik [ctb]
 Repository: CRAN
 Date/Publication: 2025-04-23 00:20:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:59:28 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:49:42 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: ggdist

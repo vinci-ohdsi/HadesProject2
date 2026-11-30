@@ -1,11 +1,11 @@
-264abd6723f8f2b79aa37960e3f755f6 *DESCRIPTION
+834d49fae0360b70bffc642f15329ed3 *DESCRIPTION
 8176998dd97a2e2330392f0241b315e6 *INDEX
 f866480f996416edef7a629ab30322c7 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 01293e9cff85cd46cef412eef9b0a8b7 *Meta/hsearch.rds
 e49bcc7c30c9bb8de11f5524b70959cc *Meta/links.rds
 46b563aaac8b9d096933db282bf820a3 *Meta/nsInfo.rds
-792e9647c6ef0028d19ab55d06bc0d71 *Meta/package.rds
+a9d97ae09ab3c4ad7ea9fa8f2dc748c8 *Meta/package.rds
 b762a38bdb66573df8d56e74ef0e95c9 *NAMESPACE
 d6c68f1fe41ced6e98a766a3757313da *R/brew
 9f38241d3451f54fed7fa9d47dc620b8 *R/brew.rdb
@@ -29,8 +29,8 @@ d6c5a5a109d67642dd4c5a3a1b47e6ca *broken.brew
 16ba746b58790d623d8a3f33e334ab2e *featurefull.brew
 00f8975e2392a0947e743ec77b331abd *help/AnIndex
 c486c6b7fd7eb2c6940e8215ed298cf2 *help/aliases.rds
-9c08dd93d27e5647eb8be281f3f1f303 *help/brew.rdb
-02c6255e3fb507eeb0145cfcb0796a39 *help/brew.rdx
-a63507beefac1f756bfed9d4a52e486b *help/paths.rds
+f07f8915e6c27809e5d84fafed02ad06 *help/brew.rdb
+adcf748eca22d8de834077711175f1c0 *help/brew.rdx
+67bb2ee1d056eb3ccdcc0f2533617694 *help/paths.rds
 cd132b9608628dedfe6ab451ae002ac9 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

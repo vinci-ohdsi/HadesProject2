@@ -1,4 +1,4 @@
-ca705009976f441fd5ba856df38c9b0f *DESCRIPTION
+4f0d62602d014cda36e5c2085af04b2a *DESCRIPTION
 1fc9a14322bc377463c942f5a08cc5d6 *INDEX
 ab30396b0573e2cc7a8f2a3053e2ec18 *LICENSE
 fd0028e6c185db21f8ac359125f10bb0 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 84996f096f5ca702ce67ac8177a69190 *Meta/hsearch.rds
 f526ddd9b04071b50c21cf857e2c3c23 *Meta/links.rds
 ce47720871f100018a840e087d7a8624 *Meta/nsInfo.rds
-d085e04be5df936077702fc1159be52b *Meta/package.rds
+80bed6810de5cd020557537318ae1643 *Meta/package.rds
 3406b52b375060833ba5af4d517da4dc *NAMESPACE
 5d3b35a97ae3f2e081114abffbf6ff76 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/crosstalk
@@ -15,9 +15,9 @@ f6e47bffbf27b5a51b838f0ca2b92299 *R/crosstalk.rdx
 a17245c089c6e4037fc73790e45a33a5 *README.md
 8d077c77b7a2515e86f32ae75800f42e *help/AnIndex
 fda032eb85f500cfa0ddb06648c21f43 *help/aliases.rds
-083845836c2a49259083bb8d31f44806 *help/crosstalk.rdb
-2a08b001eae6de0f9da17d9c4736df6d *help/crosstalk.rdx
-3501272495142a2feac0722a4ddd9318 *help/paths.rds
+889f020702d3c16a49e30c5658b9ef35 *help/crosstalk.rdb
+2c29f9c472b55365b612ea9b5f883d53 *help/crosstalk.rdx
+1475161f092c2c3d8857cd528bed07de *help/paths.rds
 a6101e2b268d2ffbfea2fc170ed99ad8 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 326efc06c420b738c889a65169004c97 *lib/bootstrap/bootstrap-grid.min.css

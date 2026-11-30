@@ -19,7 +19,7 @@ Imports: checkmate, CirceR, DatabaseConnector, dplyr, ggplot2, gridExtra,
 Suggests: kableExtra, knitr, ResultModelManager, RSQLite, testthat, withr
 Config/roxygen2/version: 8.0.0
 Author: Jenna Reps [aut, cre], Nathan Hall [aut], Jamie Gibert [aut]
-Built: R 4.6.1; ; 2026-11-19 12:57:35 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:56:31 UTC; windows
 RemoteType: github
 Remotes: ohdsi/OhdsiReportGenerator
 RemoteHost: api.github.com

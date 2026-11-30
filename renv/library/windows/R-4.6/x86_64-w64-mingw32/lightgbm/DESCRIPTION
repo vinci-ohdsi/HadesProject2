@@ -23,7 +23,7 @@ Author: Yu Shi [aut], Guolin Ke [aut], Damien Soukhavong [aut], James Lamb [aut,
 Maintainer: James Lamb <jaylamb20@gmail.com>
 Repository: CRAN
 Date/Publication: 2025-02-13 22:20:09 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:24:12 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:27:42 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: lightgbm

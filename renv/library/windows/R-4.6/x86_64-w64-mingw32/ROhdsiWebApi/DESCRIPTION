@@ -21,7 +21,7 @@ Encoding: UTF-8
 VignetteBuilder: knitr
 Language: en-US
 Author: Gowtham Rao [aut, cre], Martijn Schuemie [aut], Jamie Gilbert [aut], Observational Health Data Science and Informatics [cph]
-Built: R 4.6.1; ; 2026-11-19 12:51:42 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:51:46 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteRepo: ROhdsiWebApi

@@ -17,7 +17,7 @@ Author: Jeroen Ooms [aut, cre] (<https://orcid.org/0000-0002-4035-0289>), Gábor
 Maintainer: Jeroen Ooms <jeroenooms@gmail.com>
 Repository: CRAN
 Date/Publication: 2024-10-04 09:40:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:46:10 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:40:48 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: sys

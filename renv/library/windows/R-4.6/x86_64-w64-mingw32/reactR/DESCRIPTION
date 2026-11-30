@@ -20,7 +20,7 @@ Packaged: 2024-09-14 13:24:57 UTC; kentr
 Author: Facebook Inc [aut, cph] (React library in lib, https://reactjs.org/; see AUTHORS for full list of contributors), Michel Weststrate [aut, cph] (mobx library in lib, https://github.com/mobxjs), Kent Russell [aut, cre] (R interface), Alan Dipert [aut] (R interface), Greg Lin [aut] (R interface)
 Repository: CRAN
 Date/Publication: 2024-09-14 13:50:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:39:58 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 12:49:35 UTC; windows
 RemoteType: standard
 RemoteRef: reactR
 RemotePkgRef: reactR

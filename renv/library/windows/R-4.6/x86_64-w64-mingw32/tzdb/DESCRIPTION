@@ -20,7 +20,7 @@ Author: Davis Vaughan [aut, cre], Howard Hinnant [cph] (Author of the included d
 Maintainer: Davis Vaughan <davis@posit.co>
 Repository: CRAN
 Date/Publication: 2025-03-15 22:50:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:14:38 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 02:44:38 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: tzdb

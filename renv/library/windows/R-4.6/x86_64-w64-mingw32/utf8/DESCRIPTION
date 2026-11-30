@@ -18,7 +18,7 @@ Author: Patrick O. Perry [aut, cph], Kirill Müller [cre] (ORCID: <https://orcid
 Maintainer: Kirill Müller <kirill@cynkra.com>
 Repository: CRAN
 Date/Publication: 2025-06-08 19:00:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:33 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 02:44:17 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: utf8

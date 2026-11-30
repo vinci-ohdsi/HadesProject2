@@ -20,7 +20,7 @@ Author: Greg Lin [aut, cre], Tanner Linsley [ctb, cph] (React Table library), Em
 Maintainer: Greg Lin <glin@glin.io>
 Repository: CRAN
 Date/Publication: 2025-12-01 16:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 06:24:12 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 14:07:54 UTC; windows
 RemoteType: standard
 RemoteRef: reactable
 RemotePkgRef: reactable

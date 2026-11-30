@@ -16,7 +16,7 @@ Packaged: 2023-12-16 07:21:30 UTC; greg
 Author: Jeffrey Horner [aut, cph], Greg Hunt [aut, cre, cph]
 Maintainer: Greg Hunt <greg@firmansyah.com>
 Date/Publication: 2023-12-16 08:30:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:45:54 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:42:09 UTC; windows
 RemoteType: standard
 RemoteRef: brew
 RemotePkgRef: brew

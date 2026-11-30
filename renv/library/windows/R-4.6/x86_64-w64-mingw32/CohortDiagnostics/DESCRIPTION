@@ -25,7 +25,7 @@ Language: en-US
 StagedInstall: no
 Config/testthat/edition: 3
 Author: Jamie Gilbert [aut, cre], Gowtham Rao [aut], Martijn Schuemie [aut], Patrick Ryan [aut], James Weaver [aut], Observational Health Data Science and Informatics [cph]
-Built: R 4.6.1; ; 2026-11-19 12:53:42 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:53:25 UTC; windows
 RemoteType: github
 Remotes: ohdsi/OhdsiShinyModules
 RemoteHost: api.github.com

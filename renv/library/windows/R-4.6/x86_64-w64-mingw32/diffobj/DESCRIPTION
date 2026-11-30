@@ -23,7 +23,7 @@ Author: Brodie Gaslam [aut, cre], Michael B. Allen [ctb, cph] (Original C implem
 Maintainer: Brodie Gaslam <brodie.gaslam@yahoo.com>
 Repository: CRAN
 Date/Publication: 2025-04-21 08:30:02 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:14:15 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:19:46 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: diffobj

@@ -26,7 +26,7 @@ Author: Hadley Wickham [aut], Lionel Henry [aut], Thomas Lin Pedersen [cre, aut]
 Maintainer: Thomas Lin Pedersen <thomas.pedersen@posit.co>
 Repository: CRAN
 Date/Publication: 2025-10-21 16:10:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:06:42 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:22:25 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: svglite

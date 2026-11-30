@@ -1,6 +1,6 @@
 dc144c5cddfb81a40214a8778e0099e5 *AUTHORS
 d188e35151a1ed5f1c0255038aa2661e *CITATION
-6982e7286d1edc18f4e0d8bb356527a8 *DESCRIPTION
+333b7b695865a2e8b621a2c226d4fc89 *DESCRIPTION
 72d3d532ab6d9e675096c596ee6c2f66 *INDEX
 e46b7d8ebf65d2acad7be572833e45ba *Meta/Rd.rds
 c06693304a255490bc890b0bcfad8b4b *Meta/data.rds
@@ -8,7 +8,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 14b836a378fd83bfef70f14ad53a233f *Meta/hsearch.rds
 9878e104bd0e8527321eb18abb6f8e3f *Meta/links.rds
 eed557827c9bb462124bd452f0c6d6a7 *Meta/nsInfo.rds
-f90c55c2fd39e3bb76dcaa7e6b4f2587 *Meta/package.rds
+3c59ca27c9d73211c41d05dc9d200a41 *Meta/package.rds
 0cfcde7fb6647af48fe106054011d8c7 *NAMESPACE
 20e26320e33f04788869f908dc432789 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/paletteer
@@ -28,8 +28,8 @@ f2d6c6b4dac07efff8774bfdec5229cd *help/figures/README-unnamed-chunk-4-1.png
 ad0a494c3d2d0b49349749eb0df30740 *help/figures/README-unnamed-chunk-6-1.png
 785484d91aff14b4fab248155fbf5a37 *help/figures/README-unnamed-chunk-7-1.png
 1867f6715f9c7e69984af9ad345ded87 *help/figures/logo.png
-b234991b804e8698cf77e1690918fad9 *help/paletteer.rdb
-94decf532b4550920eef4669da8f14a3 *help/paletteer.rdx
-e0adc3794829ff38cfe971d0876f5c18 *help/paths.rds
+fb9b71a7cf04e096b629551387ae3eb6 *help/paletteer.rdb
+1053c05935cbdfdaeff03756456612b6 *help/paletteer.rdx
+73414bbc5ada515e72fcc945b1a9b9b0 *help/paths.rds
 bdc208c12a0645d4a3a00eb683df6bc6 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

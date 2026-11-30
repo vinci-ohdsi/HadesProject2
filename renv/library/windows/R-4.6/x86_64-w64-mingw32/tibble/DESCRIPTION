@@ -29,7 +29,7 @@ Author: Kirill Müller [aut, cre] (ORCID: <https://orcid.org/0000-0002-1416-3412
 Maintainer: Kirill Müller <kirill@cynkra.com>
 Repository: CRAN
 Date/Publication: 2026-01-11 10:10:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:36:25 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:48:50 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: tibble

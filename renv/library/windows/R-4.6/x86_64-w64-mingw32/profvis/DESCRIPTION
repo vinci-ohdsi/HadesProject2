@@ -20,7 +20,7 @@ Author: Hadley Wickham [aut, cre], Winston Chang [aut], Javier Luraschi [aut], T
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
 Date/Publication: 2024-09-20 11:50:10 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:59:50 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 14:07:49 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: profvis

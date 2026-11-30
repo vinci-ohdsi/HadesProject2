@@ -17,7 +17,7 @@ Packaged: 2025-07-21 18:55:07 UTC; msuchard
 Author: Marc A. Suchard [aut, cre], Patrick Ryan [aut], Observational Health Data Sciences and Informatics [cph]
 Repository: CRAN
 Date/Publication: 2025-07-21 19:11:35 UTC
-Built: R 4.6.2; ; 2026-11-16 07:45:13 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 15:36:30 UTC; windows
 RemoteType: standard
 RemoteRef: IterativeHardThresholding
 RemotePkgRef: IterativeHardThresholding

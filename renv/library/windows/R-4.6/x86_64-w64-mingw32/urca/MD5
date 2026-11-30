@@ -1,6 +1,6 @@
 4a777b4579ad1352bdecfe494d39f537 *CITATION
 0c96d2a60d115fc656b60e2750de8eed *ChangeLog
-34968b87edc396a89067924a90a3842d *DESCRIPTION
+83e6c6f619c46a8c498d24ee1a2a5818 *DESCRIPTION
 33bbfc996ecadac7a818fd52f781cfee *INDEX
 728c38448c32b1b461d5c2aa5b0ad041 *Licenses/License
 d6c7333e9e93cbbd3bb9fc70bbf782ff *Licenses/MacKinnonLicense.txt
@@ -10,7 +10,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 bb2e3e4e16304fccb6a689380cdecc77 *Meta/hsearch.rds
 e475e0d31f8a5b2a22a2716d2acaebce *Meta/links.rds
 bebd00003f7e6806140b68ce74b36589 *Meta/nsInfo.rds
-95e1dfcc4e5b2d1a7e735f8c9f583d7b *Meta/package.rds
+3a28db995bb91dde5b58fd25313e9823 *Meta/package.rds
 af118d3e3c9a2cfb33a1315528759b4c *NAMESPACE
 d6c68f1fe41ced6e98a766a3757313da *R/urca
 6ff17f4af83f0bcc38232bc5798a749f *R/urca.rdb
@@ -87,10 +87,10 @@ b6dd9fbb512d2cda192dfa35829a8e5f *data/finland.rda
 60de5e0ff7362cf4612fb119f2fbfd6a *data/nporg.rda
 40010ef5634f9288340d654258cc2477 *help/AnIndex
 923f33ad9ee3bfad739fe7f7c6b1e7d6 *help/aliases.rds
-2dcfa431c1dc5417993c708dd55caf87 *help/paths.rds
-57a125fb71293f3f4bd4fcba69f57e77 *help/urca.rdb
-7ce9e54290b101c05ea3c6755405cf7d *help/urca.rdx
+bb54c78774e3ece0029a2931dbbabdbb *help/paths.rds
+9c9cbef4ec7700d7d794cac6c6eda4ea *help/urca.rdb
+e1cc1191577b503baae7c4820337abc0 *help/urca.rdx
 0c6e85a73d84ae52b261652eda2a55dc *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 2ee9515c029c8c9a3e1cab5141d4ae0b *libs/x64/symbols.rds
-4a484be19eda66306030644bce96eca8 *libs/x64/urca.dll
+159095e7bb211e02fa3d347509e30ab2 *libs/x64/urca.dll

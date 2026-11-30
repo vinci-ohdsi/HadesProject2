@@ -24,7 +24,7 @@ Packaged: 2023-11-30 17:52:28 UTC; maechler
 Author: Martin Maechler [aut, cre] (<https://orcid.org/0000-0002-8685-9910>), Peter Rousseeuw [aut] (Fortran original, <https://orcid.org/0000-0002-3807-5353>), Anja Struyf [aut] (S original), Mia Hubert [aut] (S original, <https://orcid.org/0000-0001-6398-4850>), Kurt Hornik [trl, ctb] (port to R; maintenance(1999-2000), <https://orcid.org/0000-0003-4198-9911>), Matthias Studer [ctb], Pierre Roudier [ctb], Juan Gonzalez [ctb], Kamil Kozlowski [ctb], Erich Schubert [ctb] (fastpam options for pam(), <https://orcid.org/0000-0001-9143-4880>), Keefe Murphy [ctb] (volume.ellipsoid({d >= 3}))
 Repository: CRAN
 Date/Publication: 2023-12-01 22:10:03 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:12:33 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:18:36 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: cluster

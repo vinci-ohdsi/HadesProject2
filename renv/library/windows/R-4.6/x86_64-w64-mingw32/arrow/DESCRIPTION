@@ -46,7 +46,7 @@ Author: Neal Richardson [aut], Ian Cook [aut], Nic Crane [aut], Dewey Dunnington
 Maintainer: Jonathan Keane <jkeane@gmail.com>
 Repository: CRAN
 Date/Publication: 2026-03-25 18:10:02 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:19:52 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:24:15 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: arrow

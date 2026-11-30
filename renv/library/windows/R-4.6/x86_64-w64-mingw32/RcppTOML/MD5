@@ -1,11 +1,11 @@
-f60810ff6143def854152fa6e45fc107 *DESCRIPTION
+358297d81784ddf4b46d94eb68b1c0b8 *DESCRIPTION
 0d08e33b582bb6fbd864020747cbd315 *INDEX
 5fd06774ff2525cfe773c1a125e58524 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 f8ed6e7b133df1d3399cc484627fefcf *Meta/hsearch.rds
 d1f54730b5432fa75622c774c4f8de04 *Meta/links.rds
 4486db0a23bf36bca418feb1a9b6ea80 *Meta/nsInfo.rds
-7a8398b534a12737491b043f8bfd98c7 *Meta/package.rds
+5c3b23d343a219171db7e1064df89990 *Meta/package.rds
 8695c7fd3ad2d90aca32137a3da7c0f1 *NAMESPACE
 8ffe0d2715716ba299f10d59dc172fbe *NEWS.Rd
 d6c68f1fe41ced6e98a766a3757313da *R/RcppTOML
@@ -13,10 +13,10 @@ d6c68f1fe41ced6e98a766a3757313da *R/RcppTOML
 afc1e6c550df9e6a306338a21bacf194 *R/RcppTOML.rdx
 5ed7642ee555181f1e3f5c0a020a2cdb *README.md
 823e68ef06898f34ad3e1a58adae682f *help/AnIndex
-7bff048a2718f46931431c920c19e2ec *help/RcppTOML.rdb
-493797e0b1e46b2d381d30bcd7249a6a *help/RcppTOML.rdx
+c32c348978192d3e23a03b15df453625 *help/RcppTOML.rdb
+f80a81f4a33e5fcf695fc38d790af6b3 *help/RcppTOML.rdx
 4ad9cd632737dad22d24ecc14f82d447 *help/aliases.rds
-a8e9aeb82903b56e3bdebcf902123321 *help/paths.rds
+f0ae760fea6c6640ea68fd5e2f50ed97 *help/paths.rds
 c442aef61e57340a8ed68c6894a30da5 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 3bac4e68873576296adcad5beccc063a *include/toml++/impl/array.h
@@ -69,7 +69,7 @@ e8f90929284e50ed0c4d29b9ae49fc35 *include/toml++/impl/version.h
 f95b71a799d35255915a40a433b7344b *include/toml++/impl/yaml_formatter.h
 1885f2f0ba10da65e3f7617fc53e04c0 *include/toml++/impl/yaml_formatter.inl
 536ac9e503c560affedbed9a4acd78b5 *include/toml++/toml.h
-267bbc6efafbd1d5614e9dfd1a0199c5 *libs/x64/RcppTOML.dll
+fed872576b4ca08c6ef946aef382cbb6 *libs/x64/RcppTOML.dll
 752b19c546f9a741b2ca063f87fc3ab9 *libs/x64/symbols.rds
 4c0ba4af235fa244e3d888dc3153a392 *tinytest/arrays.toml
 4ff784d414d9d649529ad14737e1279d *tinytest/bool_datetime.toml

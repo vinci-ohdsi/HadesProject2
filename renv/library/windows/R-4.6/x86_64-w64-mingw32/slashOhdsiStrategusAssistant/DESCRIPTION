@@ -19,15 +19,15 @@ RoxygenNote: 7.3.3
 Config/testthat/edition: 3
 Author: Richard Boyce [aut, cre]
 Maintainer: Richard Boyce <rdb20@pitt.edu>
-Built: R 4.6.1; ; 2026-11-19 12:55:35 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:56:50 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteUsername: OHDSI
 RemoteRepo: SlashOhdsiStrategusAssistant
-RemoteRef: e13091017e1785f0994d1df414b67a2d37bff72c
-RemoteSha: e13091017e1785f0994d1df414b67a2d37bff72c
+RemoteRef: 9fbb07b97494f4821d8695a14b436ddec9d729a8
+RemoteSha: 9fbb07b97494f4821d8695a14b436ddec9d729a8
 GithubHost: api.github.com
 GithubRepo: SlashOhdsiStrategusAssistant
 GithubUsername: OHDSI
-GithubRef: e13091017e1785f0994d1df414b67a2d37bff72c
-GithubSHA1: e13091017e1785f0994d1df414b67a2d37bff72c
+GithubRef: 9fbb07b97494f4821d8695a14b436ddec9d729a8
+GithubSHA1: 9fbb07b97494f4821d8695a14b436ddec9d729a8

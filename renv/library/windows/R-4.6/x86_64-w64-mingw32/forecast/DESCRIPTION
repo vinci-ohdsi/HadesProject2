@@ -26,7 +26,7 @@ Author: Rob Hyndman [aut, cre, cph] (ORCID: <https://orcid.org/0000-0002-2140-53
 Maintainer: Rob Hyndman <Rob.Hyndman@monash.edu>
 Repository: CRAN
 Date/Publication: 2026-03-18 06:13:07 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:36:31 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:48:50 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: forecast

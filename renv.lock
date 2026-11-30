@@ -10987,8 +10987,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "OHDSI",
       "RemoteRepo": "SlashOhdsiAcpClient",
-      "RemoteRef": "8d02e87cbd78b04e25c11f58588a873beff3838e",
-      "RemoteSha": "8d02e87cbd78b04e25c11f58588a873beff3838e"
+      "RemoteRef": "0e9def7b84c88aea6819578a278d43e406d48724",
+      "RemoteSha": "0e9def7b84c88aea6819578a278d43e406d48724"
     },
     "slashOhdsiStrategusAssistant": {
       "Package": "slashOhdsiStrategusAssistant",
@@ -11034,8 +11034,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "OHDSI",
       "RemoteRepo": "SlashOhdsiStrategusAssistant",
-      "RemoteRef": "e13091017e1785f0994d1df414b67a2d37bff72c",
-      "RemoteSha": "e13091017e1785f0994d1df414b67a2d37bff72c"
+      "RemoteRef": "9fbb07b97494f4821d8695a14b436ddec9d729a8",
+      "RemoteSha": "9fbb07b97494f4821d8695a14b436ddec9d729a8"
     },
     "snow": {
       "Package": "snow",

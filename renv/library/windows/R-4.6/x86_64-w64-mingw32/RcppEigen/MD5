@@ -1,6 +1,6 @@
 85ae8c4845d02f52b357eb46770fa686 *CITATION
 8b394fa87a687b21a763754e0891b7af *COPYRIGHTS
-3e7837cac6e973827f25d9998fbe6dc6 *DESCRIPTION
+3160886f3496aea7fda0cd0f018bcd72 *DESCRIPTION
 3da0da86cde258f6b65faa5051f4b75e *INDEX
 e42bf18a51bf55ebd814dbec277ee8a9 *LICENSE
 7457803d51f38c161447e1c7025590e2 *Meta/Rd.rds
@@ -8,7 +8,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 41d7c508f8ebfc9900369db5acefd885 *Meta/hsearch.rds
 ecc1a07cf89f69e73ad0001efa8a3da7 *Meta/links.rds
 48bada8a739ba883e21360f4adc3952c *Meta/nsInfo.rds
-0f36ff76c1158038b3799814676232b3 *Meta/package.rds
+9bc58823dfcbfa32b8f54abc8b72886b *Meta/package.rds
 80793f039326afcc89dc7b1997439886 *Meta/vignette.rds
 742cc37f7265d5c5769876355e6dd8a8 *NAMESPACE
 538d260aec3afdb31a0e37c243984ee1 *NEWS.Rd
@@ -22,10 +22,10 @@ c52f521406b904dee163f3286ba491e8 *doc/RcppEigen-Introduction.Rnw
 bddef8fabed2bbf6a142aa866fa9033d *doc/index.html
 a3f7e1e72bbe54ef5e0acaf6e0a90521 *examples/lmBenchmark.R
 5be16e2e201fdecb30c7e250b26b55ab *help/AnIndex
-0c63a1962396d4b1f156767770ab4938 *help/RcppEigen.rdb
-740851adc8275f80582eee0c93760a28 *help/RcppEigen.rdx
+cdac8267e1b572ee18ba8b3747a53fc8 *help/RcppEigen.rdb
+7158cd084f18bd25da99428b43bfd4f5 *help/RcppEigen.rdx
 4500628c849341b03852ec51b21aabc9 *help/aliases.rds
-81bb58e40022244659e6cda6c3a02d2f *help/paths.rds
+eec76c5be78c63e3384d1f21e35ce408 *help/paths.rds
 3540dc004363d834c7ccc1495c16ed96 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 145af623d4b14c143f728edefb421c90 *include/Eigen/Cholesky
@@ -564,7 +564,7 @@ e32b6e9a7992d683ed5e5258516e69e5 *include/unsupported/Eigen/src/SpecialFunctions
 6cf9e021f1bc3e964b85f3b436337d4a *include/unsupported/Eigen/src/Splines/Spline.h
 a7a8b63bca04532ec7b30e6134764558 *include/unsupported/Eigen/src/Splines/SplineFitting.h
 bc75ab5a8c3ca729f8dcb08c309b6f47 *include/unsupported/Eigen/src/Splines/SplineFwd.h
-d8ba4e2fb330c58353988475a52b637f *libs/x64/RcppEigen.dll
+673f7fa535dd855c8f297d8f43749f86 *libs/x64/RcppEigen.dll
 a12c65f00a5819309551fc076a61eca7 *libs/x64/symbols.rds
 b4f0b014ec53404e843dbc718fabf57e *skeleton/Makevars
 b4f0b014ec53404e843dbc718fabf57e *skeleton/Makevars.win

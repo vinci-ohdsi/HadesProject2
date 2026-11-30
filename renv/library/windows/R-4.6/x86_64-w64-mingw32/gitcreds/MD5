@@ -1,4 +1,4 @@
-ba77889888647f4fd929c50b84eea485 *DESCRIPTION
+a68886c8b0546aa4df2a1a7fd9c9edee *DESCRIPTION
 5fd25a52bea747f60aaa764bdb353991 *INDEX
 fd6302a7bb0d29c2fba79b66644039bc *LICENSE
 5957aae02a2ff6b6ceccdacfed62aa45 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 cb3f7a4e836cdf22dfd54af4365146a8 *Meta/hsearch.rds
 a672de673f9098bbccef2b0755630de6 *Meta/links.rds
 95d7e57c33a994e135e9c4c7bb43e4f5 *Meta/nsInfo.rds
-17d036bdb29fcbd6521e2d3a7f6e7a36 *Meta/package.rds
+ed68e5cb3ac4d18ffa6a4def212f7fd9 *Meta/package.rds
 214d99f2ce7320bac0b4689408e5ed38 *Meta/vignette.rds
 0d1ea6e7936dc778f0cee3be19b228a7 *NAMESPACE
 4372e2972c799d13dd80105bd9ddd99c *NEWS.md
@@ -22,8 +22,8 @@ ffac8e37f7bfefbb2236d127a5ffce12 *doc/package.R
 66879e3ebd62dcce31979a69dfd92767 *doc/package.html
 d86e00bbce154a51a657639ac1a1868a *help/AnIndex
 b2c5372c7c6f9898ba8c0691cd89042d *help/aliases.rds
-9a0c204b3424db1d371c725d0f5be63a *help/gitcreds.rdb
-b6cbed130d7eb6687277443a422b0844 *help/gitcreds.rdx
-a5690e50fd98eb1032d9b9e997b154a0 *help/paths.rds
+04b48829dbdfb728fb508a58de31d636 *help/gitcreds.rdb
+f12d23af6ede6cdd3bd704a32e6ef07e *help/gitcreds.rdx
+ab9821449361377b375a2aa29f39ac5d *help/paths.rds
 e1d6dfdcb10ac6095b68fcc26f66c09a *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

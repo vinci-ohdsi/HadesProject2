@@ -21,7 +21,7 @@ Author: Gábor Csárdi [cre, aut]
 Maintainer: Gábor Csárdi <csardi.gabor@gmail.com>
 Repository: CRAN
 Date/Publication: 2021-09-27 15:10:02 UTC
-Built: R 4.6.2; ; 2026-11-16 05:06:58 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:22:54 UTC; windows
 RemoteType: standard
 RemoteRef: rcmdcheck
 RemotePkgRef: rcmdcheck

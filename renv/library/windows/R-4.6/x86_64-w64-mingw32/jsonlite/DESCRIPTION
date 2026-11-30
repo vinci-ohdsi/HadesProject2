@@ -17,7 +17,7 @@ Packaged: 2025-03-26 11:36:10 UTC; jeroen
 Author: Jeroen Ooms [aut, cre] (<https://orcid.org/0000-0002-4035-0289>), Duncan Temple Lang [ctb], Lloyd Hilaiel [cph] (author of bundled libyajl)
 Repository: CRAN
 Date/Publication: 2025-03-27 06:40:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:30 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 02:44:13 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: jsonlite

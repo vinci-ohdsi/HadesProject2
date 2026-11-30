@@ -1,4 +1,4 @@
-f656e5432577c31012fe60579db04414 *DESCRIPTION
+320046b25be10b9e622f18c17a2a536f *DESCRIPTION
 b79daaf452177d3b608f5be7d5229adc *INDEX
 d863c76b0410281271c62c58c6639147 *LICENSE
 20e90882c94fe64b193a9b3bf1a6c198 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 b5dfaf9ceeb6fd9f36025872e9e751f6 *Meta/hsearch.rds
 946f5719bb603b118f26713b920806b8 *Meta/links.rds
 025210b096ead4da3cbe71870bee58d4 *Meta/nsInfo.rds
-28b7ba82f40bedd42ed2258f38998b03 *Meta/package.rds
+c6a3be5a2c2cdc55e8eff7018781766e *Meta/package.rds
 19e63fe1b68d3d1bc4f90852475fa478 *Meta/vignette.rds
 520be9c7ffa06faf0b5333781b70cf29 *NAMESPACE
 f1ceec72fb9ad5b6776f5c7a2c8ee7d3 *NEWS.md
@@ -37,9 +37,9 @@ b30884872dcbdaea031f7a1b00d6d16c *examples/visit-sequences.csv
 d962b2177f39cdc628d8b72160e9379a *examples/visit-sequences.json
 5fc61fd11f3a6fe31e81e2ac1320b390 *help/AnIndex
 920da4e3fb244b402a7d482c31f84f85 *help/aliases.rds
-61694c7c8ce10b459daad2f3b975f039 *help/paths.rds
-7f6513867b6f670a0bc01ef899fe4601 *help/sunburstR.rdb
-59f59eb275ca47fb4927b797764e9417 *help/sunburstR.rdx
+d37835d3b24e1f6c9cb49fea48c922ae *help/paths.rds
+9e5240cce7df445c05645eb3735f4b0f *help/sunburstR.rdb
+37cfde595778654f05deb5fff4ed220e *help/sunburstR.rdx
 a20be8648d32e1721cc824c9dacf5fe6 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 7d26c825a4745e689d91b358351450f9 *htmlwidgets/lib/d2b/LICENSE

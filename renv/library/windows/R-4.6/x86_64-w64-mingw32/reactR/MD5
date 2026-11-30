@@ -1,4 +1,4 @@
-28f40f7be0d44c36551bcc407d3c1390 *DESCRIPTION
+76c336093a0fbb81ca0f8882ed22a803 *DESCRIPTION
 96ad139a9640b3dfe2405f81f8e7b7a7 *INDEX
 5dafa3d4b464de235f553581158b84ee *LICENSE
 35f46fdaef30d7dd7b0f09f861d644c1 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 47add87224d8daa97dcc25833c6252be *Meta/hsearch.rds
 2f906c7726b3f5bb9377e444e1cb3ce3 *Meta/links.rds
 8907ff4bb92de401f5d7897ab5e6a015 *Meta/nsInfo.rds
-70899be1244cba519dc284d0fbe204f2 *Meta/package.rds
+368955313eced683183fd389acb25411 *Meta/package.rds
 b5beffbdcdd28053b20ad951138951ac *Meta/vignette.rds
 28afa80f0c5c48a8edc2245bc3ab32f6 *NAMESPACE
 874aafebe974a382ab2d839b862e0f53 *NEWS.md
@@ -28,9 +28,9 @@ f63b2d72b768d4a9422a6cb810444a9d *doc/intro_htmlwidgets.R
 9457fb818868111f2c58a9fc563019c7 *examples/office-fabric.R
 0ac634b6e6c44658c94964acab94925b *help/AnIndex
 f1961f8351ddbd51f7fb462e6fe4b394 *help/aliases.rds
-d2eae5276714004355d0944ea5a7d720 *help/paths.rds
-59c91853c07f1530b104fe64eaa18080 *help/reactR.rdb
-ff121fbc48b6de2eb103b8977cd3db3d *help/reactR.rdx
+9b9cbea47413fae3d90c64fedfa9a24f *help/paths.rds
+f0e0e93be00b7593be2099640806ae0e *help/reactR.rdb
+cfad1b8994be7434effa34447a939e42 *help/reactR.rdx
 3f4d891191aa26da016f167ea7143186 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 f534a520931d5f4e8ab2cdecc1d3354a *templates/input_app.R.txt

@@ -21,7 +21,7 @@ Author: Lionel Henry [aut, cre], Hadley Wickham [aut] (ORCID: <https://orcid.org
 Maintainer: Lionel Henry <lionel@posit.co>
 Repository: CRAN
 Date/Publication: 2026-01-08 08:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:14:38 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 12:49:19 UTC; windows
 RemoteType: standard
 RemoteRef: lifecycle
 RemotePkgRef: lifecycle

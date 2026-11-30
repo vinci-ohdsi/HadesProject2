@@ -19,7 +19,7 @@ Encoding: UTF-8
 Language: en-US
 Config/roxygen2/version: 8.0.0
 Author: Ostropolets Anna [aut, cre], Schuemie Martjn [aut], Observational Health Data Science and Informatics [cph]
-Built: R 4.6.1; ; 2026-11-19 12:51:36 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:51:41 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteRepo: Keeper

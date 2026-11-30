@@ -1,4 +1,4 @@
-78bb1f4bd61964d12e9d63e051eefc95 *DESCRIPTION
+84ec8397b4c3d6eb4a1e43fca62a0a29 *DESCRIPTION
 0417681a40d38721908e1d1716bcb9fc *INDEX
 e030d64fd9a1d615530d6c8b631d855b *Meta/Rd.rds
 6ae3874d8711beff6dd7056bd2928136 *Meta/data.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 f0178c8f21db95c55b7f0854b3cd664a *Meta/hsearch.rds
 328caa2ab4c9bfdb19ad71f88e7728d5 *Meta/links.rds
 380743d8c7d2e3b17d50870b2fe3a990 *Meta/nsInfo.rds
-b0b97173139971bc23b438669c4dccb2 *Meta/package.rds
+7afd4ce24e93784ae768ecbf0de0e825 *Meta/package.rds
 bd8f77411038f29a09c03abb19f40a63 *NAMESPACE
 d1aaf562a1c59ed78d4f542061e85a51 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/shinyWidgets
@@ -432,9 +432,9 @@ db5f98edc127bce7bf078f9a9f056aad *help/figures/pretty.png
 de3e7d5660cc3d77b2a23a18ece9d387 *help/figures/switchInput.png
 6e89b667ffe9ebf5becdf68cb55dca07 *help/figures/treeinput.png
 e04f91e7005a6522c05fbe13b7a4d753 *help/figures/virtual-select.png
-c20c57980366472fd6baa0e5b419f4da *help/paths.rds
-95a278d1199996587333ddd0def9abe6 *help/shinyWidgets.rdb
-88f97d1d60764b2cf8e9751046808268 *help/shinyWidgets.rdx
+521e47250c3457205e93b79816e27727 *help/paths.rds
+f17c2b323705fb92ef2cb0b0194544d4 *help/shinyWidgets.rdb
+2c99642df524bb904630ea0a06d31a47 *help/shinyWidgets.rdx
 bdcc7722eeda54904bef2dcd5f4c1785 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 26f9600e19cd73837be44aa415a74499 *packer/WinBox.js

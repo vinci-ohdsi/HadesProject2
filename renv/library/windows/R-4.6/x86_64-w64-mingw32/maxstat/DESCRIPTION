@@ -15,7 +15,7 @@ Author: Torsten Hothorn [aut, cre] (ORCID: <https://orcid.org/0000-0001-8301-047
 Maintainer: Torsten Hothorn <Torsten.Hothorn@R-project.org>
 Repository: CRAN
 Date/Publication: 2025-05-02 14:30:10 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:14:47 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 12:49:38 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: maxstat

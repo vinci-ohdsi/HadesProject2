@@ -16,7 +16,7 @@ VignetteBuilder: knitr
 Packaged: 2021-08-21 06:16:24 UTC; bill
 Repository: CRAN
 Date/Publication: 2021-08-21 06:40:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:52:45 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:55:43 UTC; windows
 RemoteType: standard
 RemoteRef: english
 RemotePkgRef: english

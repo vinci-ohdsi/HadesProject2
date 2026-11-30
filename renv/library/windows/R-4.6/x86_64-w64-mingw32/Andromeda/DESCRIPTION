@@ -22,7 +22,7 @@ Packaged: 2026-06-11 07:09:22 UTC; schuemie
 Author: Adam Black [aut], Egill Fridgeirsson [aut], Martijn Schuemie [aut, cre], Marc A. Suchard [aut], Observational Health Data Science and Informatics [cph]
 Repository: CRAN
 Date/Publication: 2026-06-11 07:40:02 UTC
-Built: R 4.6.2; ; 2026-11-16 07:22:04 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 15:21:17 UTC; windows
 RemoteType: standard
 RemoteRef: Andromeda
 RemotePkgRef: Andromeda

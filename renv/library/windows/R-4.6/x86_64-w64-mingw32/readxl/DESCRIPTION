@@ -22,7 +22,7 @@ Author: Hadley Wickham [aut] (<https://orcid.org/0000-0003-4757-117X>), Jennifer
 Maintainer: Jennifer Bryan <jenny@posit.co>
 Repository: CRAN
 Date/Publication: 2025-03-07 17:10:02 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:40:02 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:42:38 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: readxl

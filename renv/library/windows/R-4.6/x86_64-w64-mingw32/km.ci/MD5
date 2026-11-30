@@ -1,4 +1,4 @@
-a4519f4283b59af5d8fa97605fc44670 *DESCRIPTION
+f25fc40a70e7ad16bfb394f5086c414d *DESCRIPTION
 e2c99c0e418fb345e5b5b50bf70c7abf *INDEX
 c77ee4ca606b4f322ce9f0013c5e3b3a *Meta/Rd.rds
 fb98b7bb09bf592182fdaa4c4472539f *Meta/data.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 5cd568fc3a9112321974b7a4976b2aef *Meta/hsearch.rds
 4b6ba3b6dd87b40aed7fe64f41cfb1af *Meta/links.rds
 045fb5570f887f3417944a878662a6d4 *Meta/nsInfo.rds
-591fb42e559f08fbc0f38dfa7c068114 *Meta/package.rds
+7c987174aacf89e6b1ffa091a792c7b5 *Meta/package.rds
 a7aaba5e0079e4548f5e52435e18cfc6 *NAMESPACE
 20b61df788820264d1aea9c29a80bf9b *NEWS
 d6c68f1fe41ced6e98a766a3757313da *R/km.ci
@@ -15,8 +15,8 @@ d6c68f1fe41ced6e98a766a3757313da *R/km.ci
 4210b71c14b1ae6b5360b4ec14c6af49 *data/rectum.dat.rda
 5fda74234aa68609a005d4975cc0fe18 *help/AnIndex
 c3a95b155a1407af3c70da3318dc7a46 *help/aliases.rds
-adb6f6ac39ece0e669b7556ef53023e5 *help/km.ci.rdb
-20eb40bf59e02bb0d86d6acd42951ba1 *help/km.ci.rdx
-f1b6108efafbdb07c4ec40312254a7e3 *help/paths.rds
+e67848b5c18fa62b72838749772c7685 *help/km.ci.rdb
+0f6268f30c172b1ae728feedc95156ce *help/km.ci.rdx
+566c1ed35dd45666c7e209bbc91aa049 *help/paths.rds
 c075d0541ec4e961baecfec8727c94c7 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

@@ -23,7 +23,7 @@ Author: Marc A. Suchard [aut, cre], Martijn J. Schuemie [aut], Trevor R. Shaddox
 Maintainer: Marc A. Suchard <msuchard@ucla.edu>
 Repository: CRAN
 Date/Publication: 2026-05-27 06:20:14 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 07:40:26 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 15:28:58 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: Cyclops

@@ -21,7 +21,7 @@ Packaged: 2025-10-29 10:09:55 UTC; schuemie
 Author: Martijn Schuemie [aut, cre], Marc Suchard [aut], Observational Health Data Science and Informatics [cph]
 Repository: CRAN
 Date/Publication: 2025-10-29 10:40:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:16:06 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:42:35 UTC; windows
 RemoteType: standard
 RemoteRef: ParallelLogger
 RemotePkgRef: ParallelLogger

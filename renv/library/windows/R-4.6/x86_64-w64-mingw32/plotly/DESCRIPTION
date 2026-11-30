@@ -27,7 +27,7 @@ Author: Carson Sievert [aut, cre] (ORCID: <https://orcid.org/0000-0002-4958-2844
 Maintainer: Carson Sievert <cpsievert1@gmail.com>
 Repository: CRAN
 Date/Publication: 2026-01-24 07:50:02 UTC
-Built: R 4.6.1; ; 2026-11-19 12:55:54 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:55:10 UTC; windows
 RemoteType: standard
 RemoteRef: plotly
 RemotePkgRef: plotly

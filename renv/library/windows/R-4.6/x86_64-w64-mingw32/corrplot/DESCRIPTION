@@ -18,7 +18,7 @@ Packaged: 2024-10-14 05:38:35 UTC; weita
 Author: Taiyun Wei [cre, aut], Viliam Simko [aut], Michael Levy [ctb], Yihui Xie [ctb], Yan Jin [ctb], Jeff Zemla [ctb], Moritz Freidank [ctb], Jun Cai [ctb], Tomas Protivinsky [ctb]
 Repository: CRAN
 Date/Publication: 2024-10-14 12:11:18 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:29 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:41:09 UTC; windows
 RemoteType: standard
 RemoteRef: corrplot
 RemotePkgRef: corrplot

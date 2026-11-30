@@ -1,4 +1,4 @@
-8e8aaa23f4b2a249f9b2fc09f391c29c *DESCRIPTION
+368f360cdf4829dcba6f3fe5ae521491 *DESCRIPTION
 533db8aaae350976617a6923900e1fc0 *INDEX
 5a20935193b3a9d7647e38833c1e4e31 *LICENSE
 7ff0fafe368e533a721ee5afa4f489c7 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 88ca93c13a73f176ad560e4251897f67 *Meta/hsearch.rds
 88586203e551c69852c90ac4df7c6991 *Meta/links.rds
 18665dd978c280710ce04a3f5dcbf7c5 *Meta/nsInfo.rds
-2bbe2c1d3a5a2c9718d10719d0feb603 *Meta/package.rds
+796ab3c30ff3fc5708f17a4820b09941 *Meta/package.rds
 451fe80009d43151fe0886ae44115397 *NAMESPACE
 6123757dd068aaf865b141f58b854e5a *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/progress
@@ -17,9 +17,9 @@ d6c68f1fe41ced6e98a766a3757313da *R/progress
 0f6f7cdb6300cfa4b844ef98fd854b5c *help/aliases.rds
 76f1f04c00cae388f24f4ff00636c2ae *help/figures/logo.png
 4a607a53806f2e5afe5a834bcace11eb *help/figures/logo.svg
-51e71c65aa1a0db5555e6e4e36797771 *help/paths.rds
-ef186165d2f455cc881b53fb3e13fce7 *help/progress.rdb
-054a77278052e47a7f83ca8e3b50d2c0 *help/progress.rdx
+2ebf287a57be844c4d03d6c5a167388b *help/paths.rds
+293917f821a432b5f573bc227d1f19f4 *help/progress.rdb
+70b247cf8686d7fcb766b2271b841d80 *help/progress.rdx
 f4c42006d6a3e5aad7d239d259497da1 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 a0515fd2f2cc1e1e123e0cf0d98df0b3 *include/RProgress.h

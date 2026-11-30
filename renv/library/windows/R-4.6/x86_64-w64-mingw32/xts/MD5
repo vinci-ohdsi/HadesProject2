@@ -1,4 +1,4 @@
-8dc1f98dcdfe5fb4153e4fa610756412 *DESCRIPTION
+2b4ba9e8170d1329c94ab866777a0d47 *DESCRIPTION
 ccc96687a85e95f94ff85e46d948f651 *INDEX
 a27f2cd53fc673820709a603868637c1 *Meta/Rd.rds
 4167631a46ad5be55c0290b74940f40f *Meta/data.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 702e4d8ecbd79bccfb5b084827f3b070 *Meta/hsearch.rds
 b301c18b494ce3345a27fedfd45f072e *Meta/links.rds
 aa283d5a448c30cc87693f33e605ae71 *Meta/nsInfo.rds
-063387c7957970d433077b03d18e30da *Meta/package.rds
+6175eb82daf00b045e5aeafc878baa53 *Meta/package.rds
 a5e4c0b25563d036d809a56f78b304f2 *Meta/vignette.rds
 8d109e152836d68726ca4ad3a9fcd5ee *NAMESPACE
 6f81b6ad3762c28b7a2c5cd1cb695f3b *NEWS.md
@@ -32,16 +32,16 @@ ff730516ee7c76aaabb6b97bbb326b53 *doc/xts.Rnw
 6a25f848ae20cb677dd73783000cc39e *doc/xts.pdf
 1431bb60600ec89d368b52be51626800 *help/AnIndex
 3246ce6c73044cefaac27faceaf49e1d *help/aliases.rds
-06f614477ca6a3d122e7d9b441db9764 *help/paths.rds
-b577afe809c3547360d6fe6517d9693b *help/xts.rdb
-16bbbdb2e87a02de5d275903831b346e *help/xts.rdx
+399edb288c39c12bfdb232c32b6c6a05 *help/paths.rds
+03d67a144fe1f75eed1f07397d134c37 *help/xts.rdb
+5bc9c0d7caeaa72a2c2a00a380058f3e *help/xts.rdx
 c47e700a3c9f5e699a8c8a1421f6bc20 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 94c23915019bc0c82b8cafeb4bb24f60 *include/xts.h
 086af5ee3a7aca5dfcaac1096ac4246d *include/xtsAPI.h
 fb8b821627015068f6c24f22e183728a *include/xts_stubs.c
 a95b6676b19167356a85f6b2765b2702 *libs/x64/symbols.rds
-646c09a9fd95f35efa3545d6dfd7a66b *libs/x64/xts.dll
+222e5a5f029e147414ee4320047766fc *libs/x64/xts.dll
 ca0456713e0804be8a3c74c37fabd9bd *tinytest/runit.rowSums-rowMeans.R
 dce145c15320daf4a6b65e76a9fa5e18 *tinytest/test-Ops.R
 e4406914c419f5e370c6481be56b6bb0 *tinytest/test-align.time.R

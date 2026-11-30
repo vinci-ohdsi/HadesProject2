@@ -22,7 +22,7 @@ Author: Jamie Gilbert [aut, cre]
 Maintainer: Jamie Gilbert <gilbert@ohdsi.org>
 Repository: CRAN
 Date/Publication: 2025-10-02 16:50:02 UTC
-Built: R 4.6.2; ; 2026-11-16 07:26:30 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 15:40:10 UTC; windows
 RemoteType: standard
 RemoteRef: ResultModelManager
 RemotePkgRef: ResultModelManager

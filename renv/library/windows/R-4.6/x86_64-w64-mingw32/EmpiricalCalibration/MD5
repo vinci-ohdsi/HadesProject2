@@ -1,5 +1,5 @@
 22556714fdbc0e63d3d4996300ed35e4 *CITATION
-0a29d63078ddaa32fc4dc49728ed5e8f *DESCRIPTION
+dcff3555c96d1dd862e3a3929ba6373c *DESCRIPTION
 dfc1cfd48fe4cce5e5afe19c685ac7f7 *INDEX
 9afbad388e63cff1f77f489196eb02cd *Meta/Rd.rds
 9601482af374ebc4292d252c5a39ed2f *Meta/data.rds
@@ -7,7 +7,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 a237b1f8787f7ae09fd0fecdd95d96c4 *Meta/hsearch.rds
 38fc687ff13931e163cc3156e0e586e9 *Meta/links.rds
 aa41c141cbec04225d5c3233c8cbb482 *Meta/nsInfo.rds
-93a31eadef6a0c04f0ced7334ad697e7 *Meta/package.rds
+655167eee8e3cac51db97edcf913a0df *Meta/package.rds
 c44c13354c2194fe905b0353ed3f69ff *Meta/vignette.rds
 5aa78c17bdf79b7681945b471decdc90 *NAMESPACE
 8791714fbac9f64ddc181b6a7e1e4b3f *NEWS.md
@@ -31,11 +31,11 @@ c52847881ec4cab19afe1737da28b0f4 *doc/EmpiricalMaxSprtCalibrationVignette.pdf
 dbb7bc192fe6643003db860ea92d5b97 *doc/EmpiricalPCalibrationVignette.pdf
 8c47767dea8f7a2d9ffe855f46ce06de *doc/index.html
 f67ed7b4e6e3aa8090ae347151dfba25 *help/AnIndex
-7da5935c0a175dc45c364489b20609a7 *help/EmpiricalCalibration.rdb
-867fc1ca2d71cf54378bc6ce6666b171 *help/EmpiricalCalibration.rdx
+6463ed2180470ecfc983b0ee569a6652 *help/EmpiricalCalibration.rdb
+53105b28129168a5ce86d0523345a611 *help/EmpiricalCalibration.rdx
 0a6190f17d26d9f542f87425b883fbc5 *help/aliases.rds
-4aed37c667270df46221524a93c1a053 *help/paths.rds
+a1be268d4e9f0b921b34f6643a2956fc *help/paths.rds
 27f61f538b926602e8e7327f9b61269f *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-c28958282795edbe6ce626f427b125f6 *libs/x64/EmpiricalCalibration.dll
+c480aa90fb776210123b0c38b1703b5d *libs/x64/EmpiricalCalibration.dll
 7dc3015b72b4bc2357238f1520975aa2 *libs/x64/symbols.rds

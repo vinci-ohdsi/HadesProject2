@@ -1,5 +1,5 @@
 32883b494063ccd5135106ce2ca5e1a3 *CITATION
-f3560fe7197f9d2f84471e2a78814a5a *DESCRIPTION
+a1837428cff9b9c7a8c983ffee214d66 *DESCRIPTION
 8f998d5476e8cffc0ef8d09ee0a59027 *INDEX
 8d9380f64772476c14ba072c05094913 *Meta/Rd.rds
 e3ebeda029edc4e90070897300662608 *Meta/data.rds
@@ -7,7 +7,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 e3c7317213421ac58eec7f3f8876a274 *Meta/hsearch.rds
 245c4a6dcca5a037258ebe32491336c3 *Meta/links.rds
 e082427703f686f7042629bd2026532c *Meta/nsInfo.rds
-a106d72411aa13955fc5b9326c72bc1a *Meta/package.rds
+41e5bf725966bf88474426edc6a35bea *Meta/package.rds
 24876e46253b0c07d2e3ad28e3312b4b *NAMESPACE
 cc0039e26976da2ed492eff86cd9f68c *NEWS
 d6c68f1fe41ced6e98a766a3757313da *R/scoring
@@ -17,8 +17,8 @@ a41c7575fd75b2909e5314a1b227860a *data/WeatherProbs.rda
 f68148f9b7c07bc14f47e76462830d71 *data/WorldEvents.rda
 ea93da1ed9a89de2b281330854b5c955 *help/AnIndex
 3849222122b890f5573b88495b060bf3 *help/aliases.rds
-8a7065306f8914da117439aa9a2d34cd *help/paths.rds
-44934ddd22dcfc9fe7884c03362d7bcc *help/scoring.rdb
-bf2d0016dc0a8c75cd5c53c7e1785b1b *help/scoring.rdx
+6d533bea81423ed1b8df642a02c1e298 *help/paths.rds
+ac6da3ce1bace652ec7acbc5e8b15ff6 *help/scoring.rdb
+6117ffd307f1b0feb43e0a0f9557ab46 *help/scoring.rdx
 cc4381adc1c61735fe759f9c5892800c *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

@@ -1,4 +1,4 @@
-19916f17cf1f603bd608efa24a80e367 *DESCRIPTION
+5ffd93dc951bd93b6e7e4d1c2a40a071 *DESCRIPTION
 9228f6c9ed1130dbc76881ef52e01a53 *INDEX
 51bdd72c5e8e30746ec7e4a725436d0d *LICENSE
 42ded64a30607d83582c19a6996a358f *Meta/Rd.rds
@@ -7,7 +7,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 a9742b028c65a8941c5dc31cd33f09a7 *Meta/hsearch.rds
 49ae8daba5488e56fee8dd4259c09743 *Meta/links.rds
 65321d4469abc5af8bcc3652e16239f8 *Meta/nsInfo.rds
-f9a90b1e6f063e1284ed0870834de39a *Meta/package.rds
+f3ed9ef1962b5e27331b1f137a37e3df *Meta/package.rds
 23952ef5687daa3cc56f9e7dcec853e4 *Meta/vignette.rds
 21ab60338f64b4524d72cc846e33387b *NAMESPACE
 fd27b48f37c2264711c71da1ff9fb765 *NEWS.md
@@ -32,8 +32,8 @@ a9cfa9e48a4bf25db7b3550f1fcf58ee *doc/recipes.R
 8611ae0061822d295a62afa667830047 *doc/recipes.html
 74d4b2c52f72a1e68f4b1bcd495c5df1 *help/AnIndex
 8f6d831f7805693e9ae4d0e55121f270 *help/aliases.rds
-b2bae705640cd79590edc814c64140e2 *help/clock.rdb
-a1c003e073593079f20762f5e14ca50e *help/clock.rdx
+b37d653bbfc62386a8174f42cf92be48 *help/clock.rdb
+3d84d6e1102b68f9dfc6bfad1dba6286 *help/clock.rdx
 a1cbaf3f328e8d74e747faacf640c7fc *help/figures/lifecycle-archived.svg
 6f521fb1819410630e279d1abf88685a *help/figures/lifecycle-defunct.svg
 391f696f961e28914508628a7af31b74 *help/figures/lifecycle-deprecated.svg
@@ -44,8 +44,8 @@ f41ed996be135fb35afe00641621da61 *help/figures/lifecycle-questioning.svg
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *help/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *help/figures/lifecycle-superseded.svg
 8f31658e3c8bbae8003a613066fd8fee *help/figures/logo.png
-784b9ad0f5c7a571fa511dd4baeadf3c *help/paths.rds
+c28214d5c569858db17fd4af92ccff69 *help/paths.rds
 977249fbb5ae3b8de10e3fa2e1f857ac *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-7cdf139969625c43b7f015d6e9dcbcab *libs/x64/clock.dll
+3866182fcdf7a249da42a7407dfca69f *libs/x64/clock.dll
 416b07a714b1b1b9e532f17f0bdf35a0 *libs/x64/symbols.rds

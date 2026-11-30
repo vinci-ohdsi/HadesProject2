@@ -1,12 +1,12 @@
 cffcb1ed229d98b92d31576c96fb5117 *CITATION
-013a820331241236b1a02ee639b76253 *DESCRIPTION
+d005de8d5d19e125006ddf93c15031ca *DESCRIPTION
 e63fb7b74275ae1f83812f93279e4d4d *INDEX
 8f070e8bfe83bdf7b2f4f4424d291fa4 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 94a66130b5082411c5601c3317c49f9b *Meta/hsearch.rds
 2d15adb39be09b22665bac8bf2f65710 *Meta/links.rds
 3e2ee3058b9165932b6bdb07e4d38ec6 *Meta/nsInfo.rds
-29a35200375223a028bd17967e5d570d *Meta/package.rds
+dc4bb29c7ebff91b4ab096d3fdf7a522 *Meta/package.rds
 344e4fe934dc7f7a774e7e766c5d2de4 *Meta/vignette.rds
 17668d43cf1b4165e931f4e3d7399b43 *NAMESPACE
 d6c68f1fe41ced6e98a766a3757313da *R/polynom
@@ -18,8 +18,8 @@ b45797ee7f9e6415fa775983fcd471aa *doc/polynomials.Rmd
 6fdd140fdf51bbd6880951fee0394a25 *doc/polynomials.html
 f8533a49c73cfff98b40a4ef0d3525ae *help/AnIndex
 fbb93a99bc617c79d398e7125eee8a13 *help/aliases.rds
-df0c6abe071dc8b65bfd43c3b33def7e *help/paths.rds
-21089dc58e8a68c002a4db8b798a447f *help/polynom.rdb
-f1d0b2a092928a757e433785072ea0b2 *help/polynom.rdx
+852b54960bd66809bf2fddac119024f7 *help/paths.rds
+8ddde5bbb577ca9616e142ec5af65c29 *help/polynom.rdb
+bb86313a96a5c3625e88bbed5c2a1820 *help/polynom.rdx
 6cb5c46fbd18a4dde888b795ff457d5d *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

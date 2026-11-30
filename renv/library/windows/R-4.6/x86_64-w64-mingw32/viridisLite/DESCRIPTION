@@ -19,7 +19,7 @@ Packaged: 2026-02-03 20:55:07 UTC; simon
 Author: Simon Garnier [aut, cre], Noam Ross [ctb, cph], Bob Rudis [ctb, cph], Marco Sciaini [ctb, cph], Antônio Pedro Camargo [ctb, cph], Cédric Scherer [ctb, cph]
 Repository: CRAN
 Date/Publication: 2026-02-04 06:40:10 UTC
-Built: R 4.6.2; ; 2026-11-16 02:45:30 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:40:34 UTC; windows
 RemoteType: standard
 RemoteRef: viridisLite
 RemotePkgRef: viridisLite

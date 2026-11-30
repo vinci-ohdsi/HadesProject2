@@ -24,7 +24,7 @@ Author: Russ Hyde [ctb] (improve dependencies), Chris Hammill [ctb] (improve get
 Maintainer: Christoph Glur <christoph.glur@powerpartners.pro>
 Repository: CRAN
 Date/Publication: 2025-08-25 11:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:30 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:43:14 UTC; windows
 RemoteType: standard
 RemoteRef: data.tree
 RemotePkgRef: data.tree

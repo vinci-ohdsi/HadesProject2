@@ -1,11 +1,11 @@
-d53eff05d6d5996721fbaa96d22bae4d *DESCRIPTION
+f7533e2f54eced8b5ff709a2704bb055 *DESCRIPTION
 1d44c6aa51818274a6cf9f6ace506252 *INDEX
 62011616a8959d5933ab0cf27cb5fc9c *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 9df7380ea7395ad34b0c31bdaabcc423 *Meta/hsearch.rds
 b10088972e1aea89174925e9b5df7009 *Meta/links.rds
 680c826cfb5f63947507b0968fdf8935 *Meta/nsInfo.rds
-4ebf2f7cf67e0a99bac2ddd18f9451c8 *Meta/package.rds
+fb68e3b6cf34235c304a609c8b3960d6 *Meta/package.rds
 a718d87dbd61b216ceab09e77a2dfa2f *NAMESPACE
 3bd435361c8aaf9070ceed9b3c16f4b5 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/aws.s3
@@ -17,8 +17,8 @@ f8c3b2565956cd5bdf0ff74952fc71f0 *experiments/post-experiment.md
 ba1e55ad47f526def26424b5e973ad97 *experiments/test.html
 5b99dc3a9fba24e6d8dd0c39b6b687b6 *help/AnIndex
 c1b0175d9e989a856b3f6c89cb4dc381 *help/aliases.rds
-cb0237380acedc48d62fb59c095d955a *help/aws.s3.rdb
-40c3eb2486a71f7ad47add36dfa14012 *help/aws.s3.rdx
-623b79b205170dc9e6b73be5b7bc91f1 *help/paths.rds
+3813ed68841818380ebb76b734eb3caa *help/aws.s3.rdb
+30deef5da103943aacb04dccf99f72fb *help/aws.s3.rdx
+0692880b1eb641702126f40c59fbc263 *help/paths.rds
 f8d4052a7c611a2c343a2396e432f950 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

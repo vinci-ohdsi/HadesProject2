@@ -20,7 +20,7 @@ Author: Stefan Milton Bache [aut, cph] (Original author and creator of magrittr)
 Maintainer: Lionel Henry <lionel@posit.co>
 Repository: CRAN
 Date/Publication: 2026-04-04 08:00:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:45:30 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-21 02:44:16 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: magrittr

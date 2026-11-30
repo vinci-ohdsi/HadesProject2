@@ -22,7 +22,7 @@ RoxygenNote: 8.0.0
 VignetteBuilder: knitr
 Encoding: UTF-8
 Author: Jamie Gilbert [cre, aut] (ORCID: <https://orcid.org/0000-0003-2294-3459>), Martijn Schuemie [aut], Patrick Ryan [aut], Observational Health Data Science and Informatics [cph]
-Built: R 4.6.1; ; 2026-11-19 12:53:02 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:52:52 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteRepo: SelfControlledCohort

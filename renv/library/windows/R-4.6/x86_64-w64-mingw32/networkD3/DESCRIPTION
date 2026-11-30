@@ -22,7 +22,7 @@ Author: J.J. Allaire [aut], Peter Ellis [ctb], Christopher Gandrud [aut, cre], K
 Maintainer: Christopher Gandrud <christopher.gandrud@gmail.com>
 Repository: CRAN
 Date/Publication: 2025-04-14 16:20:02 UTC
-Built: R 4.6.2; ; 2026-11-16 06:00:35 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 14:08:02 UTC; windows
 RemoteType: standard
 RemoteRef: networkD3
 RemotePkgRef: networkD3

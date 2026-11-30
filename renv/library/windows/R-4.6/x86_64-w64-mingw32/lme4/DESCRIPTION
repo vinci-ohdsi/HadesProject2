@@ -22,7 +22,7 @@ Author: Douglas Bates [aut] (<https://orcid.org/0000-0001-8316-9503>), Martin Ma
 Maintainer: Ben Bolker <bbolker+lme4@gmail.com>
 Repository: CRAN
 Date/Publication: 2025-03-26 05:40:02 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:47:38 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:48:36 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: lme4

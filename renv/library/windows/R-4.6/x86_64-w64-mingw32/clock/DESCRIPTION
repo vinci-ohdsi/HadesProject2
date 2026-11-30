@@ -25,7 +25,7 @@ Author: Davis Vaughan [aut, cre], Posit Software, PBC [cph, fnd]
 Maintainer: Davis Vaughan <davis@posit.co>
 Repository: CRAN
 Date/Publication: 2026-01-13 16:10:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:06:10 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:22:24 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: clock

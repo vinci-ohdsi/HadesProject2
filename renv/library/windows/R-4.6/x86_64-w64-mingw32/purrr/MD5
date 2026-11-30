@@ -1,4 +1,4 @@
-25037eab8a1e2ae237d67dd7b7c29927 *DESCRIPTION
+0d852822996f6562baa55d4424441414 *DESCRIPTION
 4d9be97e5f27ce52d0412759fe1a2891 *INDEX
 08d07c474f334bd4fd11467a9b5028d1 *LICENSE
 5f1766483fbc37a5650711264be2b74d *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 58d59f8bea4ce13d606c06b0b51e1457 *Meta/hsearch.rds
 3a47425181ce72ddeb2ea955ed5a988a *Meta/links.rds
 abcda9c1ee31b829deacfac32b9c8bb3 *Meta/nsInfo.rds
-e570513b3fb71d43884884910842c4df *Meta/package.rds
+ea6dfb56da93a2367ffb1c7b56de2b33 *Meta/package.rds
 aaa79747e596f8ebaf97334da9019508 *Meta/vignette.rds
 9633cd07140f89882461e1b5f6baa1c3 *NAMESPACE
 188ce8ad62ed4521b5298345995b6a24 *NEWS.md
@@ -35,10 +35,10 @@ c3978703d8f40f2679795335715e98f4 *help/figures/lifecycle-experimental.svg
 53b3f893324260b737b3c46ed2a0e643 *help/figures/lifecycle-stable.svg
 1c1fe7a759b86dc6dbcbe7797ab8246c *help/figures/lifecycle-superseded.svg
 e982d6107abb499b8e8dd0132e7b2400 *help/figures/logo.png
-27f82b9ee4e40924949fd94bc771efa2 *help/paths.rds
-5392c0e3b39c6c2a68a1b30ea31bb080 *help/purrr.rdb
-2dde8292f0fddbb397c363acf5e6e6c1 *help/purrr.rdx
+d625ed3d58a74588cc5c707e0c24eda9 *help/paths.rds
+37f14b21c086ea34f014b4c9310d0ade *help/purrr.rdb
+d0014e9c8601b0e4e4bcc6024c9ebb0f *help/purrr.rdx
 7e4af419870e67ada29b1929088e09a9 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-8ca0cf13d2a977685ae9937242b3b19d *libs/x64/purrr.dll
+b472f2a5edf6c9b6dfcc809a61a9ae14 *libs/x64/purrr.dll
 7b8db20780e2600fdbf5f4accdd37790 *libs/x64/symbols.rds

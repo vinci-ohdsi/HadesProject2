@@ -1,5 +1,5 @@
 f71b84e74c1e6b9d9e8d3a60324258a2 *CITATION
-5e2768a2277d8badbc19c03f5155b4b2 *DESCRIPTION
+bd92710b4b9ff5c35dd0565dc9d6331a *DESCRIPTION
 84fd028d3482a0011095304ba8012a00 *INDEX
 d0b909bd833cd58ea0430eda333b6447 *LICENSE
 9ed62bda3702bd2724b7c71f42cab4f0 *Meta/Rd.rds
@@ -7,7 +7,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 8ab0d014e5e05459233281594e5a0e60 *Meta/hsearch.rds
 9890c9c01e8169a6dae585ec7c8c50fe *Meta/links.rds
 4f9c20702a6cf65f89d84b70735efe1d *Meta/nsInfo.rds
-dbe1ab86a7bfc6124c6c4d088dd15790 *Meta/package.rds
+7cf9d817d0a06d98b2f90ad4a6b7f37e *Meta/package.rds
 0feb712c3b6ff40fc542eb1ccc9967cf *Meta/vignette.rds
 3d1cd02b8926010c145525fc51bf52f4 *NAMESPACE
 4b6d8f7ea8dcb001e0b59ff93d213c20 *NEWS.md
@@ -57,16 +57,16 @@ c0d2e5a54f1fa4ff02bf9533079dd1f7 *help/figures/lifecycle-defunct.svg
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *help/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *help/figures/lifecycle-superseded.svg
 3c2e51376e674c859e42e70bc95b2b9c *help/figures/logo.png
-83e45a8b97b3ee37392b85bbb221f3a7 *help/paths.rds
-11113a8ed5ca38736ae73e9bb6b50540 *help/testthat.rdb
-f9dcf36febdb9e6675edddde06d16a46 *help/testthat.rdx
+69b49ef2758bbcbcdd441ab334e82606 *help/paths.rds
+04ff2642a39482932fc2a2ac86b2356e *help/testthat.rdb
+7bf0041b30aa09f45158e96fcd347b6e *help/testthat.rdx
 e89eaff6e406cfdc90ab0cd052a2b6d5 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 543392950ccc39ed50ebf26c75de0910 *include/testthat.h
 05f098fedb1fe85ee85de806f711779f *include/testthat/testthat.h
 d337a6f13ed335d6e4b2258989df0c54 *include/testthat/vendor/catch.h
 309e91d104a5318e48fac8a48a78cf38 *libs/x64/symbols.rds
-4eab5c7b188c09aa4c2773ce33e288ee *libs/x64/testthat.dll
+3e4ef5aa48d109ce7a054804437697d1 *libs/x64/testthat.dll
 f481e7613929d4968a4a4c73031f7967 *resources/catch-routine-registration.R
 f35a879e88834e75aee99fc9817547a0 *resources/test-cpp.R
 3332a4affe5b211b37b65a3d3311d9ba *resources/test-example.cpp

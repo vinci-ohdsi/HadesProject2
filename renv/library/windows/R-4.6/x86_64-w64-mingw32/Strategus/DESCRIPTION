@@ -27,7 +27,7 @@ Language: en-US
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.0.0
 Author: Anthony Sena [aut, cre] (ORCID: <https://orcid.org/0000-0001-8630-5347>), Martijn Schuemie [aut], Jamie Gilbert [aut], Jenna Reps [ctb], Christopher Knoll [ctb], Egill Fridgeirsson [ctb], Maarten van Kessel [ctb] (ORCID: <https://orcid.org/0009-0006-8832-6030>), Sivamsh Indukuri [ctb], Observational Health Data Science and Informatics [cph]
-Built: R 4.6.1; ; 2026-11-19 12:53:20 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:53:07 UTC; windows
 RemoteType: github
 Remotes: ohdsi/CohortDiagnostics, ohdsi/PheValuator
 RemoteHost: api.github.com

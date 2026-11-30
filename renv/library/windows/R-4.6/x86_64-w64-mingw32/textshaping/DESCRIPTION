@@ -23,12 +23,12 @@ Author: Thomas Lin Pedersen [cre, aut] (ORCID: <https://orcid.org/0000-0002-5147
 Maintainer: Thomas Lin Pedersen <thomas.pedersen@posit.co>
 Repository: CRAN
 Date/Publication: 2026-03-06 10:40:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:40:38 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:41:41 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: textshaping
 RemotePkgRef: textshaping
 RemoteRepos: https://cloud.r-project.org
 RemoteReposName: CRAN
-RemotePkgPlatform: x86_64-w64-mingw32
+RemotePkgPlatform: source
 RemoteSha: 1.0.5

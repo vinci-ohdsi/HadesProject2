@@ -20,12 +20,12 @@ Author: Joe Cheng [aut], Timothy Mastny [aut], Richard Iannone [aut] (<https://o
 Maintainer: Carson Sievert <carson@rstudio.com>
 Repository: CRAN
 Date/Publication: 2025-04-11 19:50:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:39:46 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:38:25 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: sass
 RemotePkgRef: sass
 RemoteRepos: https://cloud.r-project.org
 RemoteReposName: CRAN
-RemotePkgPlatform: x86_64-w64-mingw32
+RemotePkgPlatform: source
 RemoteSha: 0.4.10

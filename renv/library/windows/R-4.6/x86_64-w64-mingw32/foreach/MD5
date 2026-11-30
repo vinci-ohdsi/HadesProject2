@@ -1,4 +1,4 @@
-21c9513cae6547873a821f34a643be38 *DESCRIPTION
+0ba312902e1217437987fe2b32b9d5e6 *DESCRIPTION
 65663e369a0b78b6a56588da039b35b0 *INDEX
 64e87717f88fc15d327d951fd28afe37 *Meta/Rd.rds
 59de4ec4dd15022d16d1f01493f25907 *Meta/demo.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 518b0ca3ff2955c186f9809dd991b66b *Meta/hsearch.rds
 a028ad10df164502217a9ccf9c641bcf *Meta/links.rds
 161473fb8cb9da64eec0d20c5eb4430c *Meta/nsInfo.rds
-a158f94006fa7fb6cafadae86265de4f *Meta/package.rds
+8d0db45a5df6f599defa780bbb3925ec *Meta/package.rds
 6631891b1e9ad775a16c930e1dd1a07b *Meta/vignette.rds
 a2ce4bf187f979797e5bb32fdf20620e *NAMESPACE
 e2f84241aae745757d60df217b3d0741 *NEWS.md
@@ -48,8 +48,8 @@ e4a12f47d6448aca6450662d1e79ed6f *examples/sinc2.R
 c53681484b1c0cc3465761d78b6e6a9a *examples/tuneRF.R
 657b936a764bf311e114895ccee17c6a *help/AnIndex
 95be1cde705d7960ece479f76824c8e5 *help/aliases.rds
-8741a1a28cc000a209a5117310aa324e *help/foreach.rdb
-463ffc8349a35a9754685a9a74392146 *help/foreach.rdx
-b1f3d0fd0291f80c7ce75d442938bac2 *help/paths.rds
+cd304301533f66763830706fb5d8e856 *help/foreach.rdb
+00d75400b1d96ad12a4349aabb8330ae *help/foreach.rdx
+978825b82893576cc700b76ef9d81437 *help/paths.rds
 1d0a22c6811ded1f8ee2d6b5db51c3c4 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

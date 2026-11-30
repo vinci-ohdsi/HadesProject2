@@ -18,7 +18,7 @@ Author: Joe Cheng [aut], Carson Sievert [aut, cre] (ORCID: <https://orcid.org/00
 Maintainer: Carson Sievert <carson@posit.co>
 Repository: CRAN
 Date/Publication: 2025-08-26 23:50:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:39:58 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:02:06 UTC; windows
 RemoteType: standard
 RemoteRef: crosstalk
 RemotePkgRef: crosstalk

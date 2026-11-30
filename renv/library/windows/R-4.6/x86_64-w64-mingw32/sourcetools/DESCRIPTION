@@ -16,7 +16,7 @@ Packaged: 2026-03-27 21:33:04 UTC; kevin
 Author: Kevin Ushey [aut, cre]
 Repository: CRAN
 Date/Publication: 2026-03-28 06:10:35 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:46:14 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:41:10 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: sourcetools

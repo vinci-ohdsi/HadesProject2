@@ -1,4 +1,4 @@
-75911c6bcd966fcb59a5bb75b42cdf90 *DESCRIPTION
+67614a4d9ee0eaaf731bb81507510874 *DESCRIPTION
 5cf0014fae20ca5af633e548274ccfb1 *INDEX
 41f560d172a5e26a6183620c419814fb *LICENSE
 1f335875c8079c92bfab07ef90a67b2a *Meta/Rd.rds
@@ -6,12 +6,12 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 1126c9a12b4e150e46cce79d31d61a4c *Meta/hsearch.rds
 14d694bd80fed5bd332754618911199b *Meta/links.rds
 f62194ad155ba5b13e1174bea3a3d4fd *Meta/nsInfo.rds
-91c44217a28b8bacc3617be67b50bbd6 *Meta/package.rds
+b854a932ea44e564baf3f04bdd9806c5 *Meta/package.rds
 67bf9da24d70edfab77849bce5a9dcd1 *NAMESPACE
 f36574edf65d8c57fd09a8f946fe6ae6 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/cli
-91ef721f8c91df76d6081bb0ef4ab3a0 *R/cli.rdb
-c9184ea099d46f84785d5990b1730f52 *R/cli.rdx
+f662662975c7640e797d843d5c23d41c *R/cli.rdb
+d53050e0f9bff945dd7e9d97ab8e8703 *R/cli.rdx
 1ccc28adea708207dbb27288ba2ca171 *R/sysdata.rdb
 32b9129b8f49123901d3216936d927a8 *R/sysdata.rdx
 f9bfeba22c0de768c4bbe2da27d8df8c *README.md
@@ -25,8 +25,8 @@ d0cceafe8a5757542eccfb7fe3ee7633 *exec/search.R
 3423fd5fe409e42c8e13163679f8117b *exec/up.R
 a5b6973539e263dfe4db4dc3da4a64c5 *help/AnIndex
 fe6b3117fbf7d9de07a024a8af1f00f8 *help/aliases.rds
-a55b676ee59c7d14be4989a54115ecd3 *help/cli.rdb
-7f2d2c66359b8aedbc1882f4af2410b8 *help/cli.rdx
+f4f7287950490c6d52f7400405d2c0b3 *help/cli.rdb
+3b41fe10f5a43cb9cb4f12a4e7d26064 *help/cli.rdx
 bd84cb28693c63aa23bbe74512417665 *help/figures/demo-spinners.svg
 ab6de8f8eec056c56e44b5de2edca236 *help/figures/get-spinner.svg
 e7bad1f8dceb766729a88ab41beb7deb *help/figures/make-spinner-custom.svg
@@ -49,11 +49,11 @@ e19cc09fc7bd3dd9e6da86b8867db773 *help/figures/progress-output2.svg
 6b058035deee58362c340d48cb07d43c *help/figures/progress-step-spin.svg
 6bdd5f1d130daa4fb09acdefd9a0d0a0 *help/figures/progress-step.svg
 f2e74e2e161402e874a8b7e168fcf250 *help/figures/progress-tasks.svg
-6adbb7838a975798725b39a3a173c7c2 *help/paths.rds
+ca749481c6a6ff214e183ab0c7929ce6 *help/paths.rds
 0451086a66abb95d94e8240d43a2946c *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 f07e6e168985b8a6dd63dafd2894d514 *include/cli/progress.h
-afcbb601c95c6af9095725f1c12cad98 *libs/x64/cli.dll
+e9c8776da9e1125c9e0bd7619a828609 *libs/x64/cli.dll
 2af77f07c9adae429460cec3719ba042 *libs/x64/symbols.rds
 aaffd10fd0246bb9d2333d0d2c920093 *logo.txt
 d39a9839b83b899498c309f4856b72be *shiny/along/app.R

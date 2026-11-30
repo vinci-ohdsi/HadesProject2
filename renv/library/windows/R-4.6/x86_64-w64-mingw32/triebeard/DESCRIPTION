@@ -19,7 +19,7 @@ NeedsCompilation: yes
 Packaged: 2023-03-04 21:40:31 UTC; ironholds
 Repository: CRAN
 Date/Publication: 2023-03-04 23:30:07 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:48:41 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:40:49 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: triebeard

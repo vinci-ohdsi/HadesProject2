@@ -22,7 +22,7 @@ Repository: CRAN
 Date/Publication: 2025-06-12 08:37:42 UTC
 Author: Os Keyes [aut, cre], Jay Jacobs [aut], Drew Schmidt [aut], Mark Greenaway [ctb], Bob Rudis [ctb], Alex Pinto [ctb], Maryam Khezrzadeh [ctb], Peter Meilstrup [ctb], Adam M. Costello [cph], Jeff Bezanson [cph], Peter Meilstrup [ctb], Xueyuan Jiang [ctb]
 Maintainer: Os Keyes <ironholds@gmail.com>
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:15:18 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 12:49:24 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: urltools

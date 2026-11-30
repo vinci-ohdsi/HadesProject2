@@ -16,7 +16,7 @@ NeedsCompilation: no
 Packaged: 2018-05-19 23:19:45 UTC; CLIENTE
 Repository: CRAN
 Date/Publication: 2018-05-20 03:26:39 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:14 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:42:18 UTC; windows
 RemoteType: standard
 RemoteRef: ini
 RemotePkgRef: ini

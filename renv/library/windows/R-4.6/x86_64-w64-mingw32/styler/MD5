@@ -1,4 +1,4 @@
-28dde12a4eb4fc3fa97cdf07440e96c3 *DESCRIPTION
+4dbe885e6fa56598c571ef03a4383149 *DESCRIPTION
 ad87650e5501272ddf80377cbded0ee9 *INDEX
 dd06d679b3382bbe05ae191c65c4662b *LICENSE
 1e7fdef131316216df8197084e3a51f1 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 af9e7b667585d7d53fa68b7d5e949538 *Meta/hsearch.rds
 cfeebd68058464e1ce2228adff06801f *Meta/links.rds
 02d13366ec52e54c31e7438f9042cdce *Meta/nsInfo.rds
-ab732b61c3e009565037dcd0432afa8e *Meta/package.rds
+5a63e2153a9c5295304c0c625d032283 *Meta/package.rds
 8db4665a5d30247e112eb40f3810f80b *Meta/vignette.rds
 1badaa447377f31bae5d108372a246d0 *NAMESPACE
 50602a9c64905331a1b92cf369cfcdb0 *NEWS.md
@@ -42,9 +42,9 @@ ce118c3dbcf6229de34c60cd22a0cccf *doc/third-party-integrations.html
 7736eea0b95bd9d131b0ffe3361d3c2c *help/AnIndex
 422136a7429674126e74bb1493fa86b0 *help/aliases.rds
 2ec82e8c678dd4d761f1b38e26c634ca *help/figures/logo.png
-c4de56ebd8b314a04719847fdfe88b41 *help/paths.rds
-fc32aed5a77683ece7d2894d9889c989 *help/styler.rdb
-c3f7c3557897877dfe913937ac7b55d0 *help/styler.rdx
+678fa172fea0ba50f00ee002920ca8fe *help/paths.rds
+7049183e9c7d464fd25f6122f3263137 *help/styler.rdb
+d6057897a90b6dcb9b0f7fb11ff50418 *help/styler.rdx
 83d4ccaad33a2aa0e5e57f5c45c0f0db *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 165fca190c1218947632bb3d80d152c5 *rstudio/addins.dcf

@@ -1,4 +1,4 @@
-c34b70bb215916f3b8d0a781b10a510c *DESCRIPTION
+322b641e878f9db0a2c29ecfdb1b6037 *DESCRIPTION
 dc38504a90c481b325657ca61d28ab4a *INDEX
 078f39ffdb5453edd5ea7d0cc7db94d3 *LICENSE
 cc08a52f5ff510590b503f9a1fd64820 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 a1ebb46bc41afe9c96c511e19f3df8f1 *Meta/hsearch.rds
 eaa459ea0fbdd3a9c09cb0490e48bc57 *Meta/links.rds
 739cbe2885aa2292378fb46ba860e75e *Meta/nsInfo.rds
-5e4a333a07a76bd9027ad5ef68410657 *Meta/package.rds
+745fd2f7e054d0d47c407d250b0f3733 *Meta/package.rds
 9b0ecac8c6de6a03fa71b918e2727eb7 *NAMESPACE
 e4c40c0abba1963d5d13c1ebd938c1b7 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/d3r
@@ -24,9 +24,9 @@ a965d33de904636fbffd0255677ee472 *examples/example_table.R
 765983d674f6a50b78abfe432cd72056 *examples/why_d3R.Rmd
 d5a88336ad862090864c41f0de1de06b *help/AnIndex
 e111fd426c5f5895d0c321faaba6ca38 *help/aliases.rds
-5ed2be6f0167de5d4a4e1bce3753b0f8 *help/d3r.rdb
-35fadf31841dabe48e62792e19bc61e5 *help/d3r.rdx
-fb148fcaf2982b2542f18e24b19232c8 *help/paths.rds
+90ecfc56fd7ba7890e8218b9a89bfba9 *help/d3r.rdb
+349d131b87cb21328b7057d95c482c89 *help/d3r.rdx
+ffbc0df135c88449afc8bec29d4f697d *help/paths.rds
 b9cf36f586ed6e14d9751d21273b62f0 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 c92626b0dac4a6f766874f2a459c4e60 *www/d3/d3-jetpack/LICENSE

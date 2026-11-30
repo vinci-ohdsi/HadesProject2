@@ -11,7 +11,7 @@ NeedsCompilation: no
 Packaged: 2018-02-11 17:49:43 UTC; merkle
 Repository: CRAN
 Date/Publication: 2018-02-12 04:05:24 UTC
-Built: R 4.6.2; ; 2026-11-16 03:59:43 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 12:39:58 UTC; windows
 RemoteType: standard
 RemoteRef: scoring
 RemotePkgRef: scoring

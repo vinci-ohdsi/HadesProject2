@@ -20,7 +20,7 @@ Packaged: 2025-02-07 10:12:53 UTC; rfitzjoh
 Author: Rich FitzJohn [aut, cre], Rob Ashton [aut], Alex Hill [ctb], Alicia Schep [ctb], Ian Lyttle [ctb], Kara Woo [ctb], Mathias Buus [aut, cph] (Author of bundled imjv library), Evgeny Poberezkin [aut, cph] (Author of bundled Ajv library)
 Repository: CRAN
 Date/Publication: 2025-02-07 11:20:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:58:05 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:45:12 UTC; windows
 RemoteType: standard
 RemoteRef: jsonvalidate
 RemotePkgRef: jsonvalidate

@@ -23,7 +23,7 @@ Author: Dirk Eddelbuettel [aut, cre] (ORCID: <https://orcid.org/0000-0001-6419-9
 Maintainer: Dirk Eddelbuettel <edd@debian.org>
 Repository: CRAN
 Date/Publication: 2026-07-25 19:40:02 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:17:35 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:22:25 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: RcppArmadillo

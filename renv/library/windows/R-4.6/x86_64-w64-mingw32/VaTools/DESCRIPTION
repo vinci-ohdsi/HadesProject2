@@ -11,7 +11,7 @@ LazyData: true
 Depends: R (>= 4.4), DatabaseConnector (>= 3.0.0)
 Imports: SqlRender (>= 1.6.6), rJava, stringr, dplyr
 RoxygenNote: 7.3.2
-Built: R 4.6.1; ; 2026-11-19 12:18:46 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:23:21 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteUsername: vinci-ohdsi

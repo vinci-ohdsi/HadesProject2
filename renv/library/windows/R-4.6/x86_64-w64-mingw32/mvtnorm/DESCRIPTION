@@ -15,7 +15,7 @@ Author: Alan Genz [aut], Frank Bretz [aut], Tetsuhisa Miwa [aut], Xuefei Mi [aut
 Maintainer: Torsten Hothorn <Torsten.Hothorn@R-project.org>
 Repository: CRAN
 Date/Publication: 2025-01-10 16:20:10 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:15:16 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:20:37 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: mvtnorm

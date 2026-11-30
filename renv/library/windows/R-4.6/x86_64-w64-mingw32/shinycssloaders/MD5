@@ -1,4 +1,4 @@
-96e97131e587b0463462696bbf722fca *DESCRIPTION
+57ec1a39eb05f0184be590dc90ed8885 *DESCRIPTION
 860c9679331064fb070117fb10eaa224 *INDEX
 0f96498a14a6bbc679a7a43fef4decb2 *LICENSE
 fe2550b82528161fa3fd2eec25b29569 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 d1172bacf52948e059258900f59a549b *Meta/hsearch.rds
 ee1659ba488bfd8c882f728e331345d7 *Meta/links.rds
 4f29f3533a02d9b5d3c01b31e07d3900 *Meta/nsInfo.rds
-176968a7d3f1289878971f4ae0466616 *Meta/package.rds
+2baec15a72e5302752e08f94f15a99bc *Meta/package.rds
 befb316ef6acfdae93b6fd200338ab2c *NAMESPACE
 5bb8427bb23aa880fb5809cc12c5e653 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/shinycssloaders
@@ -22,9 +22,9 @@ fcc579749fc1bae38abf3310a96156ab *examples/demo/ui.R
 795f5b9a2f053ce0f3a9982990b4cf7f *examples/demo/www/style.css
 e8d5fa0fb654e9cabe3c008cdab3f9b6 *help/AnIndex
 f748880387decfecba242cf53684132f *help/aliases.rds
-11884060f40553fa2fe365b5ca4f14f2 *help/paths.rds
-aa83d515f56c39cb1b596fdb6c56ba6c *help/shinycssloaders.rdb
-08da0462587a45cad4ca030571a2e159 *help/shinycssloaders.rdx
+f72558f1ba00f36c73db14f323381abc *help/paths.rds
+3aaf457227b576176957560ee114af8f *help/shinycssloaders.rdb
+924761303d6c731db0abd8f60e1eee75 *help/shinycssloaders.rdx
 5fecac504a10ec4cc9b884b3a34a03de *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 0d0345f662a757ef17eef497fa8e83fc *img/custom.gif

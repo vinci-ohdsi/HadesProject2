@@ -1,4 +1,4 @@
-4f412a23cc71d06027bf32c94e0c2f19 *DESCRIPTION
+c000cf93158e2441a9dd38e2a372d1e7 *DESCRIPTION
 bd6d28ce4ecd0647f038b3efd7a4c9f9 *INDEX
 0a7d590e580f41c12c20ad92ed84cd9f *LICENSE
 66ebf31ce04eb400abdd954e12d4affc *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 0415d0b5b779e05fd7212db74f0ce3cc *Meta/hsearch.rds
 25dee3a4b5c45efda45846198448387d *Meta/links.rds
 6942d3b1e6176488bebf4709ea2591ff *Meta/nsInfo.rds
-c74b7d669bb532155b5e35dd008063f9 *Meta/package.rds
+66807e197e264b5342c009eef87d0502 *Meta/package.rds
 e85e2b33e628da71689c82b26308492a *Meta/vignette.rds
 87e1eb33c4276f4f0bc369fcafa761a1 *NAMESPACE
 42bf79877fb9939d991355d196516415 *NEWS.md
@@ -54,10 +54,10 @@ f41ed996be135fb35afe00641621da61 *help/figures/lifecycle-questioning.svg
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *help/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *help/figures/lifecycle-superseded.svg
 cadfe3a59b549bf7e1e40f0d3e4605e6 *help/figures/logo.png
-c5a0738081b8e761410157124e89b617 *help/paths.rds
-6dd679c246b19686d8b072cf16acb8b3 *help/readr.rdb
-82591315dbbed33ee4b919abe23c1d5c *help/readr.rdx
+b6f3a554c4dd5521df7e60f66103eb3f *help/paths.rds
+d46cb32d3dccac482aef3899d6ca0d0c *help/readr.rdb
+4a88ff4a259a661a03d9c6f511543eb8 *help/readr.rdx
 e41c676c6db98ad85682e7d2415a1822 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-ead9a48d98405f3f090b2dd5214bfb69 *libs/x64/readr.dll
+7de8a374bfb7cd733569c56b3ddc31ea *libs/x64/readr.dll
 470d6d7567108d2d0d303257f0256b39 *libs/x64/symbols.rds

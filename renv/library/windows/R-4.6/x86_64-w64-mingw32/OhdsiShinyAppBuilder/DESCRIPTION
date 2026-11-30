@@ -20,7 +20,7 @@ Packaged: 2026-07-22 17:08:58 UTC; jreps
 Author: Jenna Reps [aut, cre], Nathan Hall [aut], Josh Ide [aut], Jamie Gibert [aut]
 Repository: CRAN
 Date/Publication: 2026-07-22 17:40:33 UTC
-Built: R 4.6.2; ; 2026-11-16 07:38:19 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 15:42:09 UTC; windows
 RemoteType: standard
 RemoteRef: OhdsiShinyAppBuilder
 RemotePkgRef: OhdsiShinyAppBuilder

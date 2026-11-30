@@ -14,7 +14,7 @@ NeedsCompilation: no
 Packaged: 2022-12-05 15:15:55 UTC; hornik
 Repository: CRAN
 Date/Publication: 2022-12-05 15:33:50 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:14 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:42:18 UTC; windows
 RemoteType: standard
 RemoteRef: whisker
 RemotePkgRef: whisker

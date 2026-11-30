@@ -14,7 +14,7 @@ VignetteBuilder: knitr
 Packaged: 2022-04-11 02:34:34 UTC; Bill
 Repository: CRAN
 Date/Publication: 2022-04-11 03:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 02:46:29 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:41:09 UTC; windows
 RemoteType: standard
 RemoteRef: polynom
 RemotePkgRef: polynom

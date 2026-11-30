@@ -1,11 +1,11 @@
-b28fa268af035fd122f46d7b33a78cf8 *DESCRIPTION
+46806c4bbb8743f28143243779292c32 *DESCRIPTION
 bebf46be6c0a612ca2cf8a71e7e71864 *INDEX
 2c62d2f7ab50569e1075ef33fd160f85 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 ce649452d3ac90c0a79a69c9b067c43e *Meta/hsearch.rds
 49ebb9ca970ea83fcff95f291bbca7e3 *Meta/links.rds
 367ec247177eec1be9ed69ce5a2006c4 *Meta/nsInfo.rds
-cd2f320e5c2cfb5faa90a54c6b1e60f3 *Meta/package.rds
+1b7a93f880a85f8343e6d6815d36c93a *Meta/package.rds
 1dde15f0537f070335bbe07334460a0c *Meta/vignette.rds
 d86e7de57e81846b2ca7be7fd0cb8510 *NAMESPACE
 f6fca966f6afecbc72d6906582cebd33 *NEWS.md
@@ -30,8 +30,8 @@ c35dad4f9ec9a7ca72abf69c611a1b1d *help/figures/README-paired-t-test-1.png
 6626f4ffe4131f0ef4ba0ed6f3b58b76 *help/figures/README-unnamed-chunk-10-1.png
 9df17ae92873e4969bb902bf20eaf6da *help/figures/README-unpaired-two-sample-t-test-1.png
 d747dc2ad27ab31b1ac9fa2b67b1af4b *help/figures/logo.png
-e9f642ebc45ed53b074088604b8352e9 *help/paths.rds
-659cdd4ade7749019433d35ce6ed7e1e *help/rstatix.rdb
-2486865c3506b229ea8ddb1f721626be *help/rstatix.rdx
+fd8d2b829b7b5268fbedfde89f4413f7 *help/paths.rds
+79ad375d0a8a64067b0653b23ebaf8a0 *help/rstatix.rdb
+531cf2c2b05d0cf50618b74dcc4d72ab *help/rstatix.rdx
 e307dde4cabb6a7fee106017d37cd5eb *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

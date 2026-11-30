@@ -13,7 +13,7 @@ Author: Torsten Hothorn [aut, cre], Kurt Hornik [aut]
 Maintainer: Torsten Hothorn <Torsten.Hothorn@R-project.org>
 Repository: CRAN
 Date/Publication: 2022-04-26 04:52:18 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:14:25 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:19:54 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: exactRankTests

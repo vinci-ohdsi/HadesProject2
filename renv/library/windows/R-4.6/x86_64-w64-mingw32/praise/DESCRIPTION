@@ -15,7 +15,7 @@ NeedsCompilation: no
 Packaged: 2015-08-11 02:01:43 UTC; gaborcsardi
 Repository: CRAN
 Date/Publication: 2015-08-11 08:22:28
-Built: R 4.6.2; ; 2026-11-16 02:48:18 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:40:48 UTC; windows
 RemoteType: standard
 RemoteRef: praise
 RemotePkgRef: praise

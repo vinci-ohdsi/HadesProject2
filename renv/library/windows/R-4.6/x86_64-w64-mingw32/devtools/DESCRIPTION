@@ -30,7 +30,7 @@ Author: Hadley Wickham [aut], Jim Hester [aut], Winston Chang [aut], Jennifer Br
 Maintainer: Jennifer Bryan <jenny@rstudio.com>
 Repository: CRAN
 Date/Publication: 2022-10-11 17:12:36 UTC
-Built: R 4.6.1; ; 2026-11-19 12:56:23 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:55:32 UTC; windows
 RemoteType: standard
 RemoteRef: devtools
 RemotePkgRef: devtools

@@ -25,7 +25,7 @@ Author: Claus O. Wilke [aut, cre] (ORCID: <https://orcid.org/0000-0002-7470-9261
 Maintainer: Claus O. Wilke <wilke@austin.utexas.edu>
 Repository: CRAN
 Date/Publication: 2025-07-07 19:00:02 UTC
-Built: R 4.6.2; ; 2026-11-16 05:36:29 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:48:50 UTC; windows
 RemoteType: standard
 RemoteRef: cowplot
 RemotePkgRef: cowplot

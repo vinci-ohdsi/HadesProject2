@@ -25,7 +25,7 @@ Author: Joe Cheng [aut], Winston Chang [aut, cre], Posit, PBC [cph, fnd] (ROR: <
 Maintainer: Winston Chang <winston@posit.co>
 Repository: CRAN
 Date/Publication: 2026-03-18 06:12:59 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:06:13 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:22:23 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: httpuv

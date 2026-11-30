@@ -20,7 +20,7 @@ Author: Hadley Wickham [aut, cre] (ORCID: <https://orcid.org/0000-0003-4757-117X
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
 Date/Publication: 2025-05-09 23:50:06 UTC
-Built: R 4.6.2; ; 2026-11-16 02:45:33 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 11:40:32 UTC; windows
 RemoteType: standard
 RemoteRef: generics
 RemotePkgRef: generics

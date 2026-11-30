@@ -21,7 +21,7 @@ Author: Hadley Wickham [aut], Thomas Lin Pedersen [aut, cre], Posit Software, PB
 Maintainer: Thomas Lin Pedersen <thomas.pedersen@posit.co>
 Repository: CRAN
 Date/Publication: 2024-10-25 13:20:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:39:39 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:01:52 UTC; windows
 RemoteType: standard
 RemoteRef: gtable
 RemotePkgRef: gtable

@@ -23,7 +23,7 @@ Packaged: 2025-02-14 15:45:38 UTC; schuemie
 Author: Martijn Schuemie [aut, cre] (<https://orcid.org/0000-0002-0817-5361>), Marc Suchard [aut] (<https://orcid.org/0000-0001-9818-479X>)
 Repository: CRAN
 Date/Publication: 2025-02-14 16:30:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 05:06:58 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:24:58 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: EmpiricalCalibration

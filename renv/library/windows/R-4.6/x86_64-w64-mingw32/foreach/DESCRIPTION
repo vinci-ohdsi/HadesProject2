@@ -21,7 +21,7 @@ Author: Folashade Daniel [cre], Hong Ooi [ctb], Rich Calaway [ctb], Microsoft [a
 Maintainer: Folashade Daniel <fdaniel@microsoft.com>
 Repository: CRAN
 Date/Publication: 2022-02-02 09:20:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:14:37 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 12:49:22 UTC; windows
 RemoteType: standard
 RemoteRef: foreach
 RemotePkgRef: foreach

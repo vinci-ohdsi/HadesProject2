@@ -1,4 +1,4 @@
-59f2976f1d3e48f76659dec6364b49d8 *DESCRIPTION
+5d72c4a16955023b27d5a1bc1f2a8a58 *DESCRIPTION
 fc9e9813d14c9b8a8316f3eb0b4728fa *INDEX
 0ef0e04b70ea4d2654a54d611a8a86d1 *LICENSE
 c50cfb4de16b3883b3e26f2d66a614d4 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 ed70efb20396cb6acab1c28b3a0e20d2 *Meta/hsearch.rds
 fcbc9a8296f9840386a90a5184b2267c *Meta/links.rds
 31194e950bcff51bc8479feaafef2d2f *Meta/nsInfo.rds
-0f0a505407f0986904b78a8b1784ad9b *Meta/package.rds
+be4a80bf5192dfa74804da218a4f29d9 *Meta/package.rds
 480fb7140d1c4aeecfeec3c94ffd110f *Meta/vignette.rds
 5f7a0689117abfe9ca4956b1b044e768 *NAMESPACE
 18e32e649bca15d2e873315afdd8bd1e *NEWS.md
@@ -30,10 +30,10 @@ eecad0de31bccc36751960f44a1aaf2c *doc/wrappers.html
 36668f967f32c1486973ac115083932c *help/AnIndex
 d48d3f1f309dd234837e6f7a4a3c0292 *help/aliases.rds
 687ff5fe231707218ab78a7689b8011d *help/figures/logo.png
-70e6b444077c29dabdfb4b81428dd7b2 *help/glue.rdb
-82f43c515dcee8bb60a8ca4c92741279 *help/glue.rdx
-4c5693c1326272b89674c0105ed18665 *help/paths.rds
+4c5a54e87805edae30af353e35c248b9 *help/glue.rdb
+f22db54d1750236d4307a0186a2fed24 *help/glue.rdx
+4c0673250f378cdf688c0741857d2792 *help/paths.rds
 477fad2ef18053f81ebca9e9a7567c30 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-8a5b1bc21e468553a3726e95e4b5606c *libs/x64/glue.dll
+a7ffb8571c6848dcfca9dc46138047c7 *libs/x64/glue.dll
 79fe67b59b0d16b386d0e97b6f9cec80 *libs/x64/symbols.rds

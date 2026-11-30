@@ -1,5 +1,5 @@
 627b11a78382bad1db20abfcb9c3f0bd *ChangeLog
-6141dd8105b771b4a975ea8c9f61ef59 *DESCRIPTION
+73fc1f90257de04524bafd5629812202 *DESCRIPTION
 465a182ae57c2d2ecb0a979f3da656bb *INDEX
 b826f0e28a5c5ffa5d886e192493a42b *Meta/Rd.rds
 cc9c70e5952696b5d4bfb7b827bb1e64 *Meta/data.rds
@@ -8,7 +8,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 0075a6503f57b8a9e4d2de6890cafb55 *Meta/hsearch.rds
 0aefd0a69cdcab0860aa160984936863 *Meta/links.rds
 9681ca36c67f73c0abb500430aaa6211 *Meta/nsInfo.rds
-58d7e26d874c3e12aa61e201b4b315d0 *Meta/package.rds
+558dc3e45c9e2de095599fb4901f51a7 *Meta/package.rds
 5c224fe923aabc00937d673b5f62e081 *Meta/vignette.rds
 9aeb9d8babba8fdc6c6e1a354c8ac335 *NAMESPACE
 d6c68f1fe41ced6e98a766a3757313da *R/SparseM
@@ -30,11 +30,11 @@ c550474e4813cfe868765bb97c98c3b5 *doc/index.html
 79ffa8d4a3ea5633c9e89b259a079e8d *extdata/lsq.rra
 453c119e83ff6d1b28941938c2c13f90 *extdata/rua_32_ax.rua
 caf84cae60e49228d351d44667548310 *help/AnIndex
-47c3ea92e10ae961bc44ae2390374528 *help/SparseM.rdb
-454fb7853c61bfc0004dfe5be692cbf9 *help/SparseM.rdx
+7fc0f0b8c7f2dbd425b03997a4dd4d96 *help/SparseM.rdb
+ecd500580405ae9ee859b1d664296ed7 *help/SparseM.rdx
 666290f1d53fe4422b40a1a8f3c55f10 *help/aliases.rds
-f8df087b0cddd9bcc2b9da00daee7a55 *help/paths.rds
+5d2175b3c2adc3fde3415eec2ceec857 *help/paths.rds
 957a4a2ab32e37b27dc5ed1297de3840 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-c7dce1511788385f48a97054542ab737 *libs/x64/SparseM.dll
+a386194a5f290fc9d2dd783e9e0c8a07 *libs/x64/SparseM.dll
 135fb8d05aa2fbfcff82b3f5e4a90b99 *libs/x64/symbols.rds

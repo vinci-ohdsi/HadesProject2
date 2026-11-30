@@ -1,11 +1,11 @@
-94aa494757aed3f1fb182b4721162f59 *DESCRIPTION
+0d521e761a93c1d6ad9ed1e0602a65fd *DESCRIPTION
 990eef7584e9a68e083ef9973433342a *INDEX
 f1055bee64d943ffe97068b252a4fc56 *Meta/Rd.rds
 a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 93a420562f913218de7aa16b2d57cd0a *Meta/hsearch.rds
 49c8828a366049143a257f6e38ae9db7 *Meta/links.rds
 f516606ec3b908fda279f27c3e7459cc *Meta/nsInfo.rds
-82e47e8f6f1bb10f71171ea720eed842 *Meta/package.rds
+041c76d62aaf2e03506ccd253c746dbc *Meta/package.rds
 3ba0f34ae27c61be8e197b511819a738 *Meta/vignette.rds
 261c3e3ddc96347b5a8e3f19c299cc5d *NAMESPACE
 8303d148c8cffcd462b9fde549ef9226 *NEWS.md
@@ -36,8 +36,8 @@ da87ef36460fcc8fc9d643bf8ade0ae3 *doc/backend.Rmd
 55510128b0e7e531f19c4229874cfd0e *doc/spec.Rmd
 023c0025ddf69d14388f0260c9e07adb *doc/spec.html
 14a17b0195e5bc53fcbbfbb83b2c229d *help/AnIndex
-ead6616b7349d573738fa8a7a1688a83 *help/DBI.rdb
-59fa31e6ef4a975742fcb82831df01f7 *help/DBI.rdx
+7a981efadebbe7c06a8a7eb670268fd8 *help/DBI.rdb
+ac2efa40e0b0c3a17f282a1e16b0255f *help/DBI.rdx
 fdbf4ed6576c4e89285750cb1a673d00 *help/aliases.rds
 a1cbaf3f328e8d74e747faacf640c7fc *help/figures/lifecycle-archived.svg
 6f521fb1819410630e279d1abf88685a *help/figures/lifecycle-defunct.svg
@@ -48,6 +48,6 @@ f41ed996be135fb35afe00641621da61 *help/figures/lifecycle-questioning.svg
 306bef67d1c636f209024cf2403846fd *help/figures/lifecycle-soft-deprecated.svg
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *help/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *help/figures/lifecycle-superseded.svg
-35a6fac02b7599f5738433d7c33a5297 *help/paths.rds
+36c072417e20938dbc7fef82e7715361 *help/paths.rds
 ada95a852d8c1eade7b8cefd3c9757f1 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

@@ -20,7 +20,7 @@ Author: Constantin Ahlmann-Eltze [aut, cre, ctb] (<https://orcid.org/0000-0002-3
 Maintainer: Constantin Ahlmann-Eltze <artjom31415@googlemail.com>
 Repository: CRAN
 Date/Publication: 2022-10-13 14:41:57 UTC
-Built: R 4.6.2; ; 2026-11-16 05:36:34 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:48:57 UTC; windows
 RemoteType: standard
 RemoteRef: ggsignif
 RemotePkgRef: ggsignif

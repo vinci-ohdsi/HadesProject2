@@ -13,7 +13,7 @@ Author: Steve Dutky [aut] (S original; then (after MM's port) revised and modifi
 Maintainer: Martin Maechler <maechler@stat.math.ethz.ch>
 Repository: CRAN
 Date/Publication: 2024-10-03 23:00:54 UTC
-Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-19 12:12:10 UTC; windows
+Built: R 4.6.1; x86_64-w64-mingw32; 2026-11-30 13:18:16 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: bitops

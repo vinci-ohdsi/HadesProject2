@@ -1,4 +1,4 @@
-0c3a9d18706c35bb298590593cdd2f47 *DESCRIPTION
+0f21ebba1cefae6bf2ddbf26276f2734 *DESCRIPTION
 928385f6c1a609dd49fcb29a3eeaade8 *INDEX
 d254f5a3b74bceb172cce80b575b9324 *LICENSE
 267e524f3a0daefc294f39b666c2f177 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 ed54d58323477898000e985b31203934 *Meta/hsearch.rds
 39681a964060eb63a686a0de6bf8beb3 *Meta/links.rds
 55b314f4c5a875b66e429e30349dd4b7 *Meta/nsInfo.rds
-a9ee9709ebcdab4e0d5c2bd114a5b8e8 *Meta/package.rds
+b84ffc3a480197c8489c6c6450d10c07 *Meta/package.rds
 56158277fa90a914e0feadc2058fe0dc *Meta/vignette.rds
 da7a04ecba63e8e86a31df13ec39202e *NAMESPACE
 baa4282b367666a748d96457127e2df0 *NEWS.md
@@ -46,9 +46,9 @@ ed42e3fbd7cc30bc6ca8fa9b658e24a8 *help/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *help/figures/lifecycle-superseded.svg
 3e37187a872ed03ef1dbbaa59d8245b7 *help/figures/logo-dark.svg
 00823f6064abfd7c3ded8218e81a5e51 *help/figures/logo.svg
-a81d887b4a4e1bbf228761d70dbcf59b *help/paths.rds
-309d9644c3a6cfc751b6e58bfe20498c *help/promises.rdb
-e962567328e38c584bee1d536aaa53b1 *help/promises.rdx
+97d68254fe18a28e2705e8d1397b0de9 *help/paths.rds
+d2ffcbe1f236e2bded2b6e86520127e0 *help/promises.rdb
+f1f2055d5a1a479dc63b99f933a19403 *help/promises.rdx
 d05841c786cbc145ab1933714fecab91 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
 3838d67128cd29175496c3d131f9ae02 *promise_task.cpp

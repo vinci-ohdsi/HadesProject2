@@ -19,7 +19,7 @@ Author: Olaf Mersmann [aut], Claudia Beleites [ctb], Rainer Hurling [ctb], Ari F
 Maintainer: Joshua M. Ulrich <josh.m.ulrich@gmail.com>
 Repository: CRAN
 Date/Publication: 2024-09-04 18:30:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 02:57:11 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 11:52:16 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: microbenchmark

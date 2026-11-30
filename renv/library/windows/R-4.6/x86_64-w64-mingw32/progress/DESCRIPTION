@@ -19,7 +19,7 @@ Author: Gábor Csárdi [aut, cre], Rich FitzJohn [aut], Posit Software, PBC [cph
 Maintainer: Gábor Csárdi <csardi.gabor@gmail.com>
 Repository: CRAN
 Date/Publication: 2023-12-06 10:30:02 UTC
-Built: R 4.6.2; ; 2026-11-16 05:36:25 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:48:49 UTC; windows
 RemoteType: standard
 RemoteRef: progress
 RemotePkgRef: progress

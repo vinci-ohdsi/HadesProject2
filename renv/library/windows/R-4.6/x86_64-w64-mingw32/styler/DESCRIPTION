@@ -38,7 +38,7 @@ Author: Kirill Müller [aut] (ORCID: <https://orcid.org/0000-0002-1416-3412>), L
 Maintainer: Lorenz Walthert <lorenz.walthert@icloud.com>
 Repository: CRAN
 Date/Publication: 2025-10-13 05:10:09 UTC
-Built: R 4.6.2; ; 2026-11-16 05:36:33 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:23:33 UTC; windows
 RemoteType: standard
 RemoteRef: styler
 RemotePkgRef: styler

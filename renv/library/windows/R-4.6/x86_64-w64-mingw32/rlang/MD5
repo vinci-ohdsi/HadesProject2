@@ -1,4 +1,4 @@
-e6bdd15fa6c055c625d3a302968027a5 *DESCRIPTION
+fc2b502da9125afc7e6143412074f7a0 *DESCRIPTION
 6af07a5d42850ccb80120deafc41870e *INDEX
 e6f43178fbfc71c5d0c6586954b66df1 *LICENSE
 37528428833c8f1d9a0062928935f2ae *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 c326b9acff8a72ea2557e6927e3a5ede *Meta/hsearch.rds
 1c1497e596a35ea932cd846ee9ab6840 *Meta/links.rds
 9e40bdc66abac1dc66d17f8dfb6bbd41 *Meta/nsInfo.rds
-4999aa2cd8b1c8eddd12bee8dd39bcdf *Meta/package.rds
+554bd23c95058bb79ee211b87bc3daf8 *Meta/package.rds
 aee4485d7866884894016981c7b2f517 *NAMESPACE
 74b0ebbb28029c1fc6e64410b881fa40 *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/rlang
@@ -27,10 +27,10 @@ c3978703d8f40f2679795335715e98f4 *help/figures/lifecycle-experimental.svg
 53b3f893324260b737b3c46ed2a0e643 *help/figures/lifecycle-stable.svg
 1c1fe7a759b86dc6dbcbe7797ab8246c *help/figures/lifecycle-superseded.svg
 42e90e0813fee26f77866a2f8025b3ba *help/figures/logo.png
-0ae832b45e76e8b12303fbaa43d17ed0 *help/paths.rds
-157fa093faa4229ee0a8bfaf613c2334 *help/rlang.rdb
-320780fe3e85662f9551b6dfaf56ec31 *help/rlang.rdx
+0e09132758c83a93a7cc122615319eaa *help/paths.rds
+72287d158ceb2c27577ab52d7a81f5e4 *help/rlang.rdb
+580e0b98907dff80468aa206c3539803 *help/rlang.rdx
 04a597ea9602902dcb4f30f1ed3ccfe1 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-013ec392d3dcae332e160b025b6dcf72 *libs/x64/rlang.dll
+c59b427ae72902b3733b04b3d5e93a0c *libs/x64/rlang.dll
 2cb3adb739d93a8484558efd581fc776 *libs/x64/symbols.rds

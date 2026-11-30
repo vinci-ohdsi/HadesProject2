@@ -26,7 +26,7 @@ Author: Jim Hester [aut], Lionel Henry [aut, cre], Kirill Müller [aut], Kevin U
 Maintainer: Lionel Henry <lionel@posit.co>
 Repository: CRAN
 Date/Publication: 2024-10-28 13:30:02 UTC
-Built: R 4.6.1; ; 2026-11-19 12:09:58 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:16:27 UTC; windows
 RemoteType: standard
 RemoteRef: withr
 RemotePkgRef: withr

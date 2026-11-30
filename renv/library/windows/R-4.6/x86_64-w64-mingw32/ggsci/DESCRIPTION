@@ -19,7 +19,7 @@ Packaged: 2025-09-23 02:57:15 UTC; nanx
 Author: Nan Xiao [aut, cre, cph] (ORCID: <https://orcid.org/0000-0002-0250-5673>), Joshua Cook [ctb], Clara Jégousse [ctb], Hui Chen [ctb], Miaozhu Li [ctb], iTerm2-Color-Schemes contributors [ctb, cph] (iTerm2-Color-Schemes project), Winston Chang [ctb, cph] (staticimports.R)
 Repository: CRAN
 Date/Publication: 2025-09-23 05:10:08 UTC
-Built: R 4.6.1; ; 2026-11-19 12:49:01 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:49:41 UTC; windows
 RemoteType: standard
 RemoteRef: ggsci
 RemotePkgRef: ggsci

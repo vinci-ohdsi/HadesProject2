@@ -1,5 +1,5 @@
 2996ee2cab127c7f92073ab30ac0b624 *CITATION
-d911e9b83882ed701916ec90a46085ff *DESCRIPTION
+b72e0cea187c6f4926078c297aea3016 *DESCRIPTION
 a05343c72fab70e4fff249ec6349145c *INDEX
 ffde5729405d1ce7cec5a4fef3ff1ada *LICENSE
 5b21788abd910003542bbda8c6f1bc0f *Meta/Rd.rds
@@ -8,7 +8,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 50b7d05edfe4cba72f288444d11252cc *Meta/hsearch.rds
 64126f2ccfe989f3603d30b2b5363705 *Meta/links.rds
 e03db61698391d7d82f13556cfe8d0e6 *Meta/nsInfo.rds
-22b11808c6d0c821b06f90e2d81cb9d7 *Meta/package.rds
+3214f2f46fd421b258d333259ad1b58b *Meta/package.rds
 dd8cbcc3426e2577e38cc06655d8b010 *Meta/vignette.rds
 3b8f5e3241ebebb0d9a485a32ef11e6c *NAMESPACE
 4112ff9029c9c90eab392c248acedc0a *NEWS.md
@@ -28,12 +28,12 @@ bf95e849c2b08657403ed6d27b6803f6 *doc/index.html
 808154963511e9108107ef22cc7d0dcd *help/AnIndex
 4061510f271f2cc631a6e0d58e55355e *help/aliases.rds
 68349cce281ef8ef965844cf20429f13 *help/figures/logo.png
-3c9bbe44ca59d89a544ec6349b9b77c4 *help/lubridate.rdb
-71a7202d45002d6c155d3f2bc0d83ffe *help/lubridate.rdx
-d63482ea43772445dac20fb0f39b7230 *help/paths.rds
+1ebd284ad9df33131b7d1850aa720552 *help/lubridate.rdb
+6aaae0aa2b247147954b2d44c604bda0 *help/lubridate.rdx
+c22d391f41c54216e0d1f16f8f779a11 *help/paths.rds
 eb606567500e1e866ebe782630719544 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css
-25af854987848adf66fe3473d2116d9c *libs/x64/lubridate.dll
+47c73fe0b0dd671653c238f6d94a034e *libs/x64/lubridate.dll
 16ce8a0d35879c62346709e6ede21826 *libs/x64/symbols.rds
 cbd0115223b55d1d4e6b1b9084872104 *pkgdown/assets/tidyverse.css
 1b382473f33def546c7c664480b005f6 *pkgdown/assets/tidyverse.css.map

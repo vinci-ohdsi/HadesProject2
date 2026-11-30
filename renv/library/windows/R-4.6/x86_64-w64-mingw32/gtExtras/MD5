@@ -1,4 +1,4 @@
-ff83bd09af45f78c1314c9dd0cbc30ad *DESCRIPTION
+9dd38055f5516ea28538487d9a05c685 *DESCRIPTION
 e866795383fc44cf0298f7c51d8d84f5 *INDEX
 f574d7618a87ca08c7902ce91ef96669 *LICENSE
 3fe468566e0037f1ed5c5e22c76772e2 *Meta/Rd.rds
@@ -6,7 +6,7 @@ a3e67fd9c16cad93e1f3ab2cde262116 *Meta/features.rds
 af954b395e52ef28d12e207dab29187a *Meta/hsearch.rds
 2a4c8c6a110805b5edbb350dffbd7425 *Meta/links.rds
 7662db56b699baa91d2ef448e65514f5 *Meta/nsInfo.rds
-811ecbaa33bf7150c694ea5d1bdecb49 *Meta/package.rds
+bf09729ad04b49c1178a2c4c588f11f3 *Meta/package.rds
 c893b6ee60c137f4fee2c4a933649bbf *NAMESPACE
 7581007a5a92d7cb0c6c8e60abf3bd2c *NEWS.md
 d6c68f1fe41ced6e98a766a3757313da *R/gtExtras
@@ -80,8 +80,8 @@ e3073dbc9f4cff5516952d4b36f699fe *help/figures/img-rows.png
 11f9f91788a879646d85c84035122729 *help/figures/wl-1.png
 f581adf0f229c8cabc5dc6d6ad3aa8ca *help/figures/wl-4-sq.png
 f4db4d086b216edd83a3a8ffdf00cc2a *help/figures/wl-4.png
-5aee9b1900f33797c486486dfb0457fa *help/gtExtras.rdb
-a7f11fbec657bb54a0efff38679152c3 *help/gtExtras.rdx
-74424f4959aa4b450e6a9d72273e7668 *help/paths.rds
+db965e576b2a95a2cee1853eef38930d *help/gtExtras.rdb
+752504b3a632e1c78ddaebfcda32367c *help/gtExtras.rdx
+8a035356b27ea7e0925493928aa7e00a *help/paths.rds
 dace40a194a56a856f5f17b3f0a7af14 *html/00Index.html
 ee41876c0116916bb04bcf4fe3e43d78 *html/R.css

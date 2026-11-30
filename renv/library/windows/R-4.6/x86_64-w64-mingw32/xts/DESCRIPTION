@@ -19,7 +19,7 @@ Author: Jeffrey A. Ryan [aut, cph], Joshua M. Ulrich [cre, aut], Ross Bennett [c
 Maintainer: Joshua M. Ulrich <josh.m.ulrich@gmail.com>
 Repository: CRAN
 Date/Publication: 2026-09-08 16:50:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:39:40 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 13:01:54 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: xts

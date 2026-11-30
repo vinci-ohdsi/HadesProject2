@@ -16,15 +16,15 @@ Config/testthat/edition: 3
 Config/study-agent-acp-api-version: 1
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-Built: R 4.6.1; ; 2026-11-19 12:51:47 UTC; windows
+Built: R 4.6.1; ; 2026-11-30 13:56:45 UTC; windows
 RemoteType: github
 RemoteHost: api.github.com
 RemoteUsername: OHDSI
 RemoteRepo: SlashOhdsiAcpClient
-RemoteRef: 8d02e87cbd78b04e25c11f58588a873beff3838e
-RemoteSha: 8d02e87cbd78b04e25c11f58588a873beff3838e
+RemoteRef: 0e9def7b84c88aea6819578a278d43e406d48724
+RemoteSha: 0e9def7b84c88aea6819578a278d43e406d48724
 GithubHost: api.github.com
 GithubRepo: SlashOhdsiAcpClient
 GithubUsername: OHDSI
-GithubRef: 8d02e87cbd78b04e25c11f58588a873beff3838e
-GithubSHA1: 8d02e87cbd78b04e25c11f58588a873beff3838e
+GithubRef: 0e9def7b84c88aea6819578a278d43e406d48724
+GithubSHA1: 0e9def7b84c88aea6819578a278d43e406d48724

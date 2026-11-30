@@ -23,7 +23,7 @@ Author: Gábor Csárdi [aut, cre], Alec Wong [ctb], Posit Software, PBC [cph, fn
 Maintainer: Gábor Csárdi <csardi.gabor@gmail.com>
 Repository: CRAN
 Date/Publication: 2025-06-15 21:10:02 UTC
-Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-16 04:15:50 UTC; windows
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-11-23 12:51:03 UTC; windows
 Archs: x64
 RemoteType: standard
 RemoteRef: keyring

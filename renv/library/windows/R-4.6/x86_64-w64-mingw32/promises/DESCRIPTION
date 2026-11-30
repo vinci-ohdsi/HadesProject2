@@ -25,7 +25,7 @@ Author: Joe Cheng [aut], Barret Schloerke [aut, cre] (ORCID: <https://orcid.org/
 Maintainer: Barret Schloerke <barret@posit.co>
 Repository: CRAN
 Date/Publication: 2025-11-01 06:30:02 UTC
-Built: R 4.6.2; ; 2026-11-16 04:39:57 UTC; windows
+Built: R 4.6.2; ; 2026-11-23 13:02:05 UTC; windows
 RemoteType: standard
 RemoteRef: promises
 RemotePkgRef: promises
