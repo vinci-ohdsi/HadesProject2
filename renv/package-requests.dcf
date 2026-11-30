@@ -17,3 +17,15 @@
 # Source: GitHub
 # Spec: OHDSI/PatientLevelPrediction@v6.6.0
 # Dependencies: true
+
+Package: SlashOhdsiAcpClient
+Source: GitHub
+Spec: OHDSI/SlashOhdsiAcpClient@0e9def7b84c88aea6819578a278d43e406d48724
+Dependencies: true
+
+Package: SlashOhdsiStrategusAssistant
+Source: GitHub
+Spec: OHDSI/SlashOhdsiStrategusAssistant@9fbb07b97494f4821d8695a14b436ddec9d729a8
+Dependencies: true
+
+
