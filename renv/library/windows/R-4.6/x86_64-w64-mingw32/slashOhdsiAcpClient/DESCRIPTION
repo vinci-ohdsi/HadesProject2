@@ -1,0 +1,30 @@
+Package: slashOhdsiAcpClient
+Type: Package
+Title: ACP Client for slash-ohdsi Workflow Integrations
+Version: 0.0.3
+Authors@R: c(person(given = "Richard", family = "Boyce", email = "rdb20@pitt.edu", role = c("aut", "cre")))
+Description: Thin R client for the OHDSI Study Agent ACP bridge. Provides explicit client objects, health checks, and typed wrappers around ACP flows and actions.
+Author: Richard Boyce [aut, cre]
+Maintainer: Richard Boyce <rdb20@pitt.edu>
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+VignetteBuilder: knitr
+Imports: httr, jsonlite, utils, tools
+Config/testthat/edition: 3
+Config/study-agent-acp-api-version: 1
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Built: R 4.6.1; ; 2026-11-30 13:56:45 UTC; windows
+RemoteType: github
+RemoteHost: api.github.com
+RemoteUsername: OHDSI
+RemoteRepo: SlashOhdsiAcpClient
+RemoteRef: 0e9def7b84c88aea6819578a278d43e406d48724
+RemoteSha: 0e9def7b84c88aea6819578a278d43e406d48724
+GithubHost: api.github.com
+GithubRepo: SlashOhdsiAcpClient
+GithubUsername: OHDSI
+GithubRef: 0e9def7b84c88aea6819578a278d43e406d48724
+GithubSHA1: 0e9def7b84c88aea6819578a278d43e406d48724
